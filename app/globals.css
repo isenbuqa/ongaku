@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@custom-variant light (&:where(html.light, html.light *));
+
+@theme {
+  --font-sans: var(--font-noto-sans-jp), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif-jp), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+  --color-theme-bg: var(--theme-bg);
+  --color-theme-text: var(--theme-text);
+  --color-theme-accent: var(--theme-accent);
+  --color-theme-accent-sec: var(--theme-accent-sec);
+  --color-theme-surface: var(--theme-surface);
+  --color-theme-surface-hover: var(--theme-surface-hover);
+  --color-theme-border: var(--theme-border);
+  --color-theme-border-hover: var(--theme-border-hover);
+  --color-theme-muted: var(--theme-muted);
+  --color-theme-faint: var(--theme-faint);
+  --color-theme-overlay: var(--theme-overlay);
+}
+
+@layer base {
+  :root {
+    --theme-bg: #050510;
+    --theme-text: #f0f0f0;
+    --theme-accent: #ff2d55;
+    --theme-accent-sec: #00e5ff;
+    --theme-surface: rgba(255, 255, 255, 0.05);
+    --theme-surface-hover: rgba(255, 255, 255, 0.1);
+    --theme-border: rgba(255, 255, 255, 0.1);
+    --theme-border-hover: rgba(255, 255, 255, 0.2);
+    --theme-muted: rgba(255, 255, 255, 0.8);
+    --theme-faint: rgba(255, 255, 255, 0.4);
+    --theme-overlay: rgba(0, 0, 0, 0.8);
+  }
+
+  html.light {
+    --theme-bg: #f8f8fa;
+    --theme-text: #1a1a24;
+    --theme-accent: #e60033;
+    --theme-accent-sec: #0099cc;
+    --theme-surface: rgba(0, 0, 0, 0.04);
+    --theme-surface-hover: rgba(0, 0, 0, 0.08);
+    --theme-border: rgba(0, 0, 0, 0.1);
+    --theme-border-hover: rgba(0, 0, 0, 0.2);
+    --theme-muted: rgba(0, 0, 0, 0.7);
+    --theme-faint: rgba(0, 0, 0, 0.4);
+    --theme-overlay: rgba(255, 255, 255, 0.85);
+  }
+}
+
+@layer utilities {
+  .writing-vertical-rl {
+    writing-mode: vertical-rl;
+  }
+}
