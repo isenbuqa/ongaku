@@ -32,11 +32,15 @@ for (let i = 0; i < songsBlocks.length; i++) {
   const lines = songsBlocks[i].split('\n').map(l => l.trim()).filter(l => l);
   if (lines.length >= 3 && lines[0].includes(' - ')) {
     const [title, artist] = lines[0].split(' - ');
-    const coverUrl = lines[1];
-    let audioUrl = lines[2];
-    // if there are more than 3 lines and the 3rd line isn't a youtube link, maybe 2nd is youtube?
-    if (!audioUrl.includes('youtube.com') && lines.length > 2) {
-      audioUrl = lines.find(l => l.includes('youtube.com')) || audioUrl;
+    let coverUrl = '';
+    let audioUrl = '';
+    
+    for (let j = 1; j < lines.length; j++) {
+      if (lines[j].includes('youtube.com') || lines[j].includes('youtu.be')) {
+        audioUrl = lines[j].trim();
+      } else if (lines[j].startsWith('http')) {
+        coverUrl = lines[j].trim();
+      }
     }
 
     const year = 1990 + Math.floor(i / 5);

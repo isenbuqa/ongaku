@@ -292,7 +292,7 @@ Are you ready tonight?', 'Tema: Metropolde Tesadüf, Kader ve Bireysel Aşk
 Sosyal Durum: Bu şarkı, "Trendy Drama" döneminin sembolü olan Tokyo Love Story dizisinin müziğidir. 1991 Japonya''sında aşk artık ailevi bir mesele değil, büyükşehirde (Tokyo) anlık tesadüflerle ("O gün, o an, o yerde") başlayan bireysel bir deneyimdir.
 Kentsel Yaşam: Şarkıdaki belirsizlik ve telaş ("Nereden başlasam bilemiyorum"), Balon ekonomisinin son demlerindeki hızlı şehir hayatını ve insanların bu hız içinde birbirini kaybetme/bulma korkusunu yansıtıyor.
 Ekonomik Kültür: Gençlerin iş çıkışı şık kıyafetlerle buluştuğu, romantizmin restoranlarda veya modern caddelerde yaşandığı, tüketim odaklı ama duygusal derinlik arayan bir orta sınıf portresi çizer.'),
-('SAY YES', 'CHAGE＆ASKA', 1991, 2, 7, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', '101-kai Me no Propose dizisinin ikonik şarkısı.', 'https://www.youtube.com/watch?v=Q9qAyt0G-jM', 'https://www.youtube.com/watch?v=Q9qAyt0G-jM', '何から伝えればいいのか 分からないまま時は流れて
+('SAY YES', 'CHAGE＆ASKA', 1991, 2, 7, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', '101-kai Me no Propose dizisinin ikonik şarkısı.', 'https://m.media-amazon.com/images/I/71RqUYgkg4L._UF1000,1000_QL80_.jpg', 'https://www.youtube.com/watch?v=Q9qAyt0G-jM', '何から伝えればいいのか 分からないまま時は流れて
 浮かんでは消えてゆく ありふれた言葉だけ
 君があんまりすてきだから ただ素直に 好きと言えないで
 多分もうすぐ 雨も止んで 二人のたそがれ
@@ -317,7 +317,7 @@ Ekonomik Kültür: Gençlerin iş çıkışı şık kıyafetlerle buluştuğu, r
 Sosyal Durum: Balon döneminin sonuna doğru, toplumdaki yüzeyselliğe bir tepki olarak "samimiyet" arayışı yükselmiştir. "Cam vitrine dizilmemek" (Garasu keesu ni narabanai you ni) ifadesi, insanların nesneleşmesine ve statü odaklı ilişkilere karşı bir duruştur.
 Kültürel Değerler: Şarkıdaki "biraz yalan veya şımarıklık aşkın baharatıdır" yaklaşımı, mükemmeliyetçi Japon toplumunda ilişkilerin daha insani ve kusurlu taraflarının kabul görmeye başladığını gösterir.
 Psikolojik Durum: "Şüphe etmeden EVET de" çağrısı, ekonomik belirsizliklerin başladığı bir dönemde, kişisel ilişkilerde güvenli bir liman arayışını temsil eder.'),
-('愛は勝つ', 'KAN', 1991, 3, 8, NULL, NULL, 'https://www.youtube.com/watch?v=-eQcHcINM2M', 'https://www.youtube.com/watch?v=-eQcHcINM2M', '余計なものなど ないよね
+('愛は勝つ', 'KAN', 1991, 3, 8, NULL, NULL, 'https://thumbnail.image.rakuten.co.jp/@0_mall/csc-online-store/cabinet/07056832/imgrc0097766422.jpg', 'https://www.youtube.com/watch?v=-eQcHcINM2M', '余計なものなど ないよね
 すべてが君と僕との 愛の構えさ
 少しくらいの 嘘やワガママも
 まるで僕らを ためすような 恋のスパイス
@@ -355,7 +355,7 @@ SAY YES...', 'Tema: Ekonomik Doygunluk ve Mutlak İyimserlik
 Ekonomik Durum: 1990 Japonya’sının "her şeyi başarabiliriz" diyen özgüveninin zirve noktasıdır. "En sonunda sevgi kazanır" (Kanarazu saigo ni ai wa katsu) mantığı, sadece aşk için değil, her türlü zorluğun (ekonomik veya sosyal) üstesinden gelinebileceğine dair genel toplumsal inancı yansıtır.
 Toplumsal Psikoloji: Şarkı bir marş niteliğindedir; yorgun düşen ("Biraz yorulsan da") iş gücüne ve topluma moral verme amacı taşır. "Fren yapmama" vurgusu, durmaksızın büyüyen Japon ekonomisinin hızıyla paralellik gösterir.
 Kültürel Motivasyon: Japonya''nın refah içinde olduğu bu dönemde, zorlukların sadece "inanarak" aşılabileceği yönündeki saf ve güçlü motivasyonel kültürün örneğidir.'),
-('どんなときも。', '槇原敬之', 1991, 4, 9, 'Sinema Filmleri ve Varyete Programları', 'Shushoku Sensen Ijou nashi filminin müziği.', 'https://www.youtube.com/watch?v=b88pxLpMZKk', 'https://www.youtube.com/watch?v=b88pxLpMZKk', '心配ないからね　君の想いが
+('どんなときも。', '槇原敬之', 1991, 4, 9, 'Sinema Filmleri ve Varyete Programları', 'Shushoku Sensen Ijou nashi filminin müziği.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP8zuFoiGa3xcz3PQP0Pqw5LMCOKZZGCgfUg&s', 'https://www.youtube.com/watch?v=b88pxLpMZKk', '心配ないからね　君の想いが
 誰かに届く　明日がきっとある
 どんなに困難で　くじけそうでも
 信じることさ　必ず最後に愛は勝つ
@@ -378,7 +378,7 @@ Carry on carry out
 Sosyal Durum: "Eskisi güzeldi diyerek yaşamak üzücü" dizesi, Japonya''nın geçmişteki büyüme mucizesine takılıp kalmak yerine yeni bir kimlik arayışında olduğunu gösterir. "Sınıf köşesinde bırakılan hayaller", katı eğitim sisteminin ve şirket kültürünün (Salaryman) dışına çıkma isteğidir.
 Bireysellik: "Sevdiğim şeye seviyorum diyebilmek" (Sukina mono wa suki), Japon toplumunun geleneksel "uyum sağlama" (tatemae) kuralına karşı, bireyin kendi özgünlüğünü (honne) koruma çabasını temsil eder.
 Ekonomik Dönüşüm: Şarkı, maddi başarıdan ziyade "kendin olma" başarısının önem kazandığı, post-modern Japon gençliğinin manifestosudur.'),
-('はじまりはいつも雨', 'ASKA', 1991, 5, 10, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Panasonic (C-Line) reklamı.', 'https://www.youtube.com/watch?v=74IKR0WeKXY', 'https://www.youtube.com/watch?v=74IKR0WeKXY', '僕の背中は自分が思うより正直かい
+('はじまりはいつも雨', 'ASKA', 1991, 5, 10, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Panasonic (C-Line) reklamı.', 'https://s3-aop.plusmember.jp/prod/public/aska/contents/discography/201812281645_01049.jpg', 'https://www.youtube.com/watch?v=74IKR0WeKXY', '僕の背中は自分が思うより正直かい
 誰かに聞かなきゃ不安になってしまうよ
 旅立つ僕の為に誓ったあの夢さえ
 古ぼけた教室のすみにおきざりのまま
@@ -418,7 +418,7 @@ Ekonomik Dönüşüm: Şarkı, maddi başarıdan ziyade "kendin olma" başarıs�
 Kültürel Durum: Japonya''nın zenginleşmesiyle birlikte "yaşam kalitesi" (Lifestyle) ve estetik ön plana çıkmıştır. Yağmurun bir engel değil, "sudan bir tünel" gibi estetik bir unsur olarak görülmesi, toplumun artık sadece hayatta kalma derdinde değil, anı güzelleştirme peşinde olduğunu gösterir.
 Sosyal Mesafe: Şarkıdaki fısıltılar ve baş başa olma arzusu, kalabalık ve gürültülü metropol hayatı içinde bireylerin kendi özel alanlarını (Privacy) yaratma ve bu mahremiyeti kutsallaştırma eğilimini yansıtır.
 Ekonomik Refahın Yansıması: "Seninle her yere gidebiliriz" vurgusu, ekonomik özgürlüğün getirdiği hareket kabiliyetini ve geleceğe dair duyulan, ancak daha sakin ve olgun olan güveni simgeler.'),
-('君がいるだけで', '米米CLUB', 1992, 1, 11, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Sugao no Mama de dizisinin müziği.', 'https://www.youtube.com/watch?v=5Q8vU0GWGzM', 'https://www.youtube.com/watch?v=5Q8vU0GWGzM', '君に逢う日は不思議なくらい
+('君がいるだけで', '米米CLUB', 1992, 1, 11, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Sugao no Mama de dizisinin müziği.', 'https://i.ytimg.com/vi/4ApxLvrnouU/maxresdefault.jpg', 'https://www.youtube.com/watch?v=5Q8vU0GWGzM', '君に逢う日は不思議なくらい
 雨が多くて
 水のトンネルくぐるみたいで
 幸せになる
@@ -447,7 +447,7 @@ Ekonomik Refahın Yansıması: "Seninle her yere gidebiliriz" vurgusu, ekonomik 
 Ekonomik/Sosyal Geçiş: Balon ekonomisinin çöküşüyle birlikte, zenginliğin getirdiği "tuzaklar" (wana) ve karmaşadan yorulan bireyin, odağını dış dünyadan (para, statü) iç dünyaya ve sadık ilişkilere çevirmesini anlatır. "En önemli şeyin ne olduğunu fark ettim" dizesi, toplumsal değer yargılarının maddiyattan insani bağlara kaydığını gösterir.
 Bireysel Psikoloji: "Dürüst olmayan bir dünya" (uso no nai sekai) vurgusu, dönemin yolsuzluklar ve ekonomik manipülasyonlarla anılan kaotik yapısına bir tepkidir. Birey, bu karmaşada ayakta kalabilmek için sığınacak bir "kalp" ve "dürüstlük" aramaktadır.
 Kültürel İmaj: 1992''nin bu devasa hiti, Japonya''da "saf aşk" temasının toplumsal bir rehabilitasyon aracı olarak yükseldiği dönemi simgeler.'),
-('悲しみは雪のように', '浜田省吾', 1992, 2, 12, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Ai to iu na no Moto ni dizisinin müziği.', 'https://www.youtube.com/watch?v=Oy7fhdAWvpk', 'https://www.youtube.com/watch?v=Oy7fhdAWvpk', '例えば 君がいるだけで 心が強くなれること
+('悲しみは雪のように', '浜田省吾', 1992, 2, 12, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Ai to iu na no Moto ni dizisinin müziği.', 'https://m.media-amazon.com/images/I/41ACetZcOGS._UF1000,1000_QL80_.jpg', 'https://www.youtube.com/watch?v=Oy7fhdAWvpk', '例えば 君がいるだけで 心が強くなれること
 何より大切なものを 気付かせてくれたね
 ありがちな罠に どこまでも
 追い込まれてゆくような 気がして
@@ -486,7 +486,7 @@ Kültürel İmaj: 1992''nin bu devasa hiti, Japonya''da "saf aşk" temasının t
 Toplumsal Durum: Meşhur Ai to iu na no Moto ni dizisinin müziği olan bu şarkı, Japonya''nın rekabetçi eğitim ve iş sisteminde ezilen genç yetişkinlerin gizli acılarını yansıtır. "Herkes ağlıyor ama gözyaşlarını göstermiyor" dizesi, Japon toplumundaki "honne" (gerçek duygular) ve "tatemae" (dışarıya gösterilen yüz) arasındaki derin uçurumu betimler.
 Sosyal Eleştiri: "Herkes tek başına acı çekiyor" vurgusu, ekonomik başarının bireyleri birbirine yakınlaştırmadığını, aksine yabancılaştırdığını savunur.
 Psikolojik Değişim: "Sevilmek istiyorsan yalnızlığı bilmelisin" ifadesi, dönemin bireycilik (individualism) anlayışının olgunlaşmaya başladığını ve insanın kendi içsel boşluğuyla yüzleşmesinin zorunlu hale geldiğini gösterir.'),
-('BLOWIN''', 'B''z', 1992, 3, 13, NULL, NULL, 'https://www.youtube.com/watch?v=4RelpKixgdw', 'https://www.youtube.com/watch?v=4RelpKixgdw', '君の肩に悲しみが 雪のように降り積もる夜には
+('BLOWIN''', 'B''z', 1992, 3, 13, NULL, NULL, 'https://i.ytimg.com/vi/MdAwBdiv4GY/maxresdefault.jpg', 'https://www.youtube.com/watch?v=4RelpKixgdw', '君の肩に悲しみが 雪のように降り積もる夜には
 心の窓をそっと開いて 僕を呼んでおくれ
 誰もが 泣いてる 涙なんて見せないけど
 誰もが 苦しんでる ひとりきりでは
@@ -505,7 +505,7 @@ Psikolojik Değişim: "Sevilmek istiyorsan yalnızlığı bilmelisin" ifadesi, d
 Kentsel Dinamizm: Şarkıdaki "rüzgarı geçmek", "şehirden süzülmek" ve "ışığı yakalamak" gibi tabirler, 90''lar başı Japonya''sının hala devam eden teknolojik ve kentsel hızını temsil eder.
 Ekonomik Gerçekçilik: "Tatlı balı yalar gibi zamanın tadını çıkarmak isterdim ama öyle olmuyor; herkes bir şeyler sırtlanmış" sözü, 80''lerin kaygısız "eğlence" döneminin bittiğini ve artık herkesin ekonomik/sosyal sorumlulukların (burden) altında olduğunu itiraf eder.
 Kültürel Kimlik: "Seni kaybetsem bile kendim olarak kalmalıyım" dizesi, geleneksel grup aidiyetinden kopan ve kendi ayakları üzerinde durmaya çalışan "yeni birey" tipolojisini güçlendirir.'),
-('それが大事', '大事MANブラザーズバンド', 1992, 4, 14, NULL, NULL, 'https://www.youtube.com/watch?v=i-4in14x5y0', 'https://www.youtube.com/watch?v=i-4in14x5y0', '「さよなら」といわれるよりも
+('それが大事', '大事MANブラザーズバンド', 1992, 4, 14, NULL, NULL, 'https://m.media-amazon.com/images/I/81uFtuS9+EL._UF894,1000_QL80_.jpg', 'https://www.youtube.com/watch?v=i-4in14x5y0', '「さよなら」といわれるよりも
 「忘れて」と言われるほうが
 切ないね 本当は まだ少し
 君の面影 探してる
@@ -545,7 +545,7 @@ BLOWIN'' BLOWIN'' IN THE WIND
 Kentsel Dönüşüm Eleştirisi: "Her bina dikildiğinde bir şehir (mahalle) yok oluyor" dizesi, Balon dönemindeki aşırı inşaat çıgınlığının ve kentsel rantın, eski mahalle kültürünü ve samimiyetini yok etmesine doğrudan bir eleştiridir.
 Ekonomik Krizin Manifestosu: "Yenilmemek, vazgeçmemek, kaçmamak" (Makenai, nagedasanai, nigenai) mottosu, Japonya''nın girdiği uzun ekonomik durgunluk (Kayıp On Yıl) döneminde halk için bir hayatta kalma rehberine dönüşmüştür.
 Maddi Değerlerin Sorgulanması: "Pahalı bir kazak vermektense, kalpten söylenmiş bir söz daha değerlidir" vurgusu, lüks tüketim çılgınlığının yerini "manevi samimiyete" bırakması gerektiğini savunur.'),
-('涙のキッス', 'サザンオールスターズ', 1992, 5, 15, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Zutto Anata ga Suki datta dizisinin müziği.', 'https://www.youtube.com/watch?v=50zo1rk3hps', 'https://www.youtube.com/watch?v=50zo1rk3hps', '負けない事 投げ出さない事 逃げ出さない事 信じ抜く事
+('涙のキッス', 'サザンオールスターズ', 1992, 5, 15, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Zutto Anata ga Suki datta dizisinin müziği.', 'https://i.scdn.co/image/ab67616d00001e023fbdbafd73f59238466524b1', 'https://www.youtube.com/watch?v=50zo1rk3hps', '負けない事 投げ出さない事 逃げ出さない事 信じ抜く事
 ダメになりそうな時 それが一番大事
 高価なニットをあげるより 下手な料理を作るより
 思いを込めた言葉が 何より嬉しかった
@@ -572,7 +572,7 @@ Maddi Değerlerin Sorgulanması: "Pahalı bir kazak vermektense, kalpten söylen
 Sosyal Durum: Gece yarısı sokaklarda amaçsızca yürümek (rojiura) ve "kalpteki delik", modern metropol hayatının getirdiği duygusal boşluğu anlatır.
 İletişimsizlik: "Hoşça kal bile diyememek" ve "kelimelere dökülemeyen vedalar", iletişimin hızlandığı ancak derinliğinin azaldığı bir dönemde bireylerin yaşadığı tıkanıklığı gösterir.
 Kültürel Psikoloji: Yağmur ve rüzgar eşliğinde geçmişe tutunma çabası, Japon toplumunun 80''lerdeki "parıltılı ve umutlu" günlerin elinden kayıp gitmesine duyduğu melankolik özlemin bir metaforu olarak okunabilir. Birey, değişen dünyaya (modern binalar, değişen şehir) rağmen içindeki "eski aşkı" (eski değerleri) korumaya çalışmaktadır.'),
-('YAH YAH YAH', 'CHAGE and ASKA', 1993, 1, 16, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Furikaereba Yatsu ga Iru dizisinin müziği.', 'https://www.youtube.com/watch?v=yfZIaTZJo0o', 'https://www.youtube.com/watch?v=yfZIaTZJo0o', '今すぐ飛んで行きたいけれど
+('YAH YAH YAH', 'CHAGE and ASKA', 1993, 1, 16, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Furikaereba Yatsu ga Iru dizisinin müziği.', 'https://i.ytimg.com/vi/nYGPOuKdusE/maxresdefault.jpg', 'https://www.youtube.com/watch?v=yfZIaTZJo0o', '今すぐ飛んで行きたいけれど
 どこへ行けばいいのか解らない
 ふられた後は寂しいものさ
 今更惨めな男だね
@@ -611,7 +611,7 @@ Kültürel Psikoloji: Yağmur ve rüzgar eşliğinde geçmişe tutunma çabası,
 Sosyal Durum: 1993 yılı, ekonomik balonun sönmesiyle toplumda biriken hayal kırıklığının dışa vurulduğu bir dönemdir. "YAH YAH YAH" nidası, Japon toplumunun o dönemdeki boğulmuşluk hissine karşı toplu bir haykırış ve katarsis (boşalım) sağlar.
 Bireysel Direniş: "Kimseden yardım istemeden kendi yolunda gitmek" ve "başkaları gülse de inanılan yolda yürümek", şirket sadakatinin sarsıldığı ve bireyin kendi başının çaresine bakmak zorunda kaldığı yeni bir sosyal sözleşmeyi yansıtır.
 Kültürel Tavır: Şarkıdaki "yumruklarını havaya kaldırma" enerjisi, Japonya''nın durgunluk dönemine girmesine rağmen hala sahip olduğu hayatta kalma enerjisini ve "asla pes etmeme" (ganbaru) kültürünün daha agresif bir formunu temsil eder.'),
-('愛のままにわがままに 僕は君だけを傷つけない', 'B''z', 1993, 2, 17, NULL, NULL, 'https://www.youtube.com/watch?v=9EPLQXcoRU8', 'https://www.youtube.com/watch?v=9EPLQXcoRU8', '誰にも知られたくない
+('愛のままにわがままに 僕は君だけを傷つけない', 'B''z', 1993, 2, 17, NULL, NULL, 'https://m.media-amazon.com/images/I/519qPNN0heL._UF1000,1000_QL80_.jpg', 'https://www.youtube.com/watch?v=9EPLQXcoRU8', '誰にも知られたくない
 百ある甘そうな話なら
 一度は触れてみたいさ
 勇気だ愛だと言葉を並べて
@@ -645,7 +645,7 @@ YAH YAH YAH YAH YAH YAH YAH', 'Tema: Bireysel Ego ve Sadakat Paradoksu
 Kültürel Dönüşüm: Şarkının adı ("Aşkın emrettiği gibi, bencilliğimle...") o dönemde yükselen aşırı bireyselliği (Selfishness) temsil eder. Balon sonrası dönemde, kolektif başarının yerini kişisel arzular ve "bencillik" ile "korumacılık" arasındaki denge almıştır.
 Ekonomik Güvensizlik: "Dünya değişse bile benim duygularım değişmeyecek" vurgusu, dış dünyadaki ekonomik ve kurumsal yapıların çöktüğü bir ortamda, sığınılabilecek tek güvenli alanın "kişisel ilişkiler" olduğunu anlatır.
 Sosyal Değişim: "Güneş yok olsa bile" gibi apokaliptik ifadeler, Japon halkının 90''ların başında hissettiği belirsizlik ve geleceğe dair duyulan gizli karamsarlığı romantik bir kılıfla sunar.'),
-('ロード', 'THE 虎 舞竜', 1993, 3, 18, NULL, NULL, 'https://www.youtube.com/watch?v=kIdd_KVRI98', 'https://www.youtube.com/watch?v=kIdd_KVRI98', 'もう信じられないなんて
+('ロード', 'THE 虎 舞竜', 1993, 3, 18, NULL, NULL, 'https://cdn.tower.jp/za/o/12/4988008092912.jpg', 'https://www.youtube.com/watch?v=kIdd_KVRI98', 'もう信じられないなんて
 言わないで　たかが愛じゃないか
 つないだ手なら離さない
 降りしきる雨の中で
@@ -689,7 +689,7 @@ Wow...
 Toplumsal Psikoloji: Bu şarkı, Japonya''daki en büyük zihniyet değişimlerinden birini simgeler: "Sıradan şeylerin mutluluk olduğunu anlamak." Balon döneminin lüks ve şaşaalı hayatının ardından gelen çöküş, insanlara gündelik ve basit anların (bir sokakta yürümek gibi) aslında en büyük zenginlik olduğunu hatırlatmıştır.
 Melankoli Kültürü: Şarkıdaki derin hüzün ve "bir daha asla dönülemeyecek o gece" teması, sadece kişisel bir kaybı değil, Japonya''nın o parıltılı, zengin ve kaygısız geçmişine duyduğu kolektif özlemi yansıtır.
 Maddi Hayal Kırıklığı: "Alınan ama verilemeyen yüzük" motifi, maddi nesnelerin (tüketim kültürünün) artık sevgiyi veya mutluluğu kurtarmaya yetmediğinin sembolik bir göstergesidir.'),
-('エロティカ・セブン', 'Southern All Stars', 1993, 4, 19, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Akuma no Kiss dizisinin müziği.', 'https://www.youtube.com/watch?v=S15qbnUbsXc', 'https://www.youtube.com/watch?v=S15qbnUbsXc', 'ちょうど一年前に　この道を通った夜
+('エロティカ・セブン', 'Southern All Stars', 1993, 4, 19, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Akuma no Kiss dizisinin müziği.', 'https://m.media-amazon.com/images/I/81yaQ6qx5aL.jpg', 'https://www.youtube.com/watch?v=S15qbnUbsXc', 'ちょうど一年前に　この道を通った夜
 昨日の事のように　はっきりと想い出す
 でももうそこには　戻れない
 何でもないような事が　幸せだったと思う
@@ -714,7 +714,7 @@ Maddi Hayal Kırıklığı: "Alınan ama verilemeyen yüzük" motifi, maddi nesn
 Kültürel Liberalleşme: Southern All Stars''ın bu provokatif şarkısı, Japon popüler kültüründe cinselliğin ve arzunun çok daha açık, hatta sürreal bir dille konuşulmaya başlandığına işaret eder. "Erotika Seven" ismi ve sözlerdeki "vahşi" vurgular, Japon medyasındaki sansür sınırlarının esnemesini temsil eder.
 Sosyal Ruh Hali: Şarkıdaki "çılgınlık" ve "kaos" teması, toplumsal düzenin (ekonomik ve sosyal) sarsıldığı bir dönemde, insanların mantıktan kaçıp içgüdüsel ve hedonistik bir dünyaya sığınma arzusunu yansıtır.
 Bireysel Kimlik: "Ben benim" vurgusu ve "normal ile çılgınlık arasındaki cennet" tanımı, geleneksel Japon ahlak değerlerinin genç nesil tarafından sorgulandığını gösterir.'),
-('裸足の女神', 'B''z', 1993, 5, 20, NULL, NULL, 'https://www.youtube.com/watch?v=ocYaT6Mfk_o', 'https://www.youtube.com/watch?v=ocYaT6Mfk_o', '魚眼レンズで君を覗いて
+('裸足の女神', 'B''z', 1993, 5, 20, NULL, NULL, 'https://m.media-amazon.com/images/I/6119IbQLP+L._UF1000,1000_QL80_.jpg', 'https://www.youtube.com/watch?v=ocYaT6Mfk_o', '魚眼レンズで君を覗いて
 熱い乳房を抱き寄せりゃ
 自分勝手に空を飛ぶ
 惚れたはれたの真ん中で
@@ -753,7 +753,7 @@ Bireysel Kimlik: "Ben benim" vurgusu ve "normal ile çılgınlık arasındaki ce
 Sosyal Hayal Kırıklığı: "Şehir ihanetlerle dolu" dizesi, iflasların, banka krizlerinin ve biten kariyerlerin olduğu 1993 Japonya''sına doğrudan bir atıftır. Toplumun kurumlara olan güveni sarsılmıştır.
 Psikolojik Direnç: "Yaralarını saklamana gerek yok" ve "acı çeken bakışların artık solmayacak" sözleri, Japonya''nın o dönemdeki "iyileşme" (healing) sürecini anlatır. Artık mükemmel görünmek zorunda olmayan, kusurlarını ve acılarını kabul eden yeni bir insan tipi ortaya çıkmaktadır.
 Gelecek Algısı: "Kendi hataların olmayan şeyler de vardır" diyerek bireyi suçluluk duygusundan kurtarmaya çalışması, ekonomik krizin altında ezilen "Salaryman" kuşağına ve gençlere yönelik bir moral desteği niteliğindedir.'),
-('innocent world', 'Mr.Children', 1994, 1, 21, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Coca-Cola reklamı.', 'https://www.youtube.com/watch?v=rfVhsgCqG0I', 'https://www.youtube.com/watch?v=rfVhsgCqG0I', 'どれだけ泣けば朝が包んでくれる
+('innocent world', 'Mr.Children', 1994, 1, 21, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Coca-Cola reklamı.', 'https://i.scdn.co/image/ab67616d0000b2730d3784c86d945f9573a09803', 'https://www.youtube.com/watch?v=rfVhsgCqG0I', 'どれだけ泣けば朝が包んでくれる
 鏡の中の 濡れた唇を噛む
 街中が裏切りにあふれてると
 スネるだけのヤツもいるけど
@@ -787,7 +787,7 @@ MY 裸足の女神よ ひとりで泣かないでもいいよ
 Toplumsal Psikoloji: 1994 yılı, Japonya’nın ekonomik mucizesinin tamamen sona erdiğinin kabullenildiği ve "Kayıp On Yıl"ın hissedildiği bir yıldı. Şarkıdaki "Pencereye yansıyan acınası adam" imgesi, yüksek beklentilerle büyüyen ancak durgunlukla yüzleşen Japon erkeğinin (Salaryman) yaşadığı özgüven kaybını ve içsel boşluğu temsil eder.
 Bireysellik: "Ben benim gibi kalarak yürümeye devam edeceğim" vurgusu, kolektif şirket kimliğinden kopup kendi bireysel yolunu bulmaya çalışan gençliğin arayışıdır.
 Kültürel Değişim: Şehrin sürekli değişmesi ama insanın içindeki "masum dünyayı" (innocent world) koruma isteği, modernleşmenin getirdiği yüzeyselliğe ve kirlenmişliğe karşı manevi bir sığınak arayışını yansıtır.'),
-('ロマンスの神様', '広瀬香美', 1994, 2, 22, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Alpen (kayak malzemeleri) reklamlarının "Kış Kraliçesi" marşı.', 'https://www.youtube.com/watch?v=T8yZWCg85Cs', 'https://www.youtube.com/watch?v=T8yZWCg85Cs', '黄昏の街を背に 抱き合えたあの頃が胸をかすめる
+('ロマンスの神様', '広瀬香美', 1994, 2, 22, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Alpen (kayak malzemeleri) reklamlarının "Kış Kraliçesi" marşı.', 'https://i.ytimg.com/vi/T8yZWCg85Cs/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDUfDX3c-fiNuO21DirKeLQfm0SKA', 'https://www.youtube.com/watch?v=T8yZWCg85Cs', '黄昏の街を背に 抱き合えたあの頃が胸をかすめる
 軽はずみな言葉が 時に人を傷つけた
 そして君は居ない
 窓に映る 哀れな男が
@@ -829,7 +829,7 @@ innocent world', 'Tema: Pragmatizm, Materyalist Aşk ve "Dürüst" Kadın
 Ekonomik Gerçekçilik: "Dünyayı sevgi ve cesaretin kurtarması yalan, hayatta kalmak için para lazım" dizesi, Balon sonrası Japonya’nın romantizmden kopup ne kadar materyalist ve pragmatik bir hale geldiğini ironik bir şekilde itiraf eder.
 Sosyal Koşullar: Şarkıdaki "Haftada iki gün izinli konforlu bir hayat" hayali, o dönemde hala ağır çalışma şartları altında olan Japonların yaşam kalitesine duyduğu özlemi gösterir.
 Eş Seçimi: Partner seçiminde karakterden önce "şartların" (gelir, sosyal statü, tip) ön plana çıkması, 90’lar Japonya''sındaki "Gokon" (toplu randevu) kültürünün ve rekabetçi evlilik piyasasının (Konkatsu''nun öncüsü) bir yansımasıdır.'),
-('恋しさと せつなさと 心強さと', '篠原涼子 with t.komuro', 1994, 3, 23, 'Anime ve Çocuk Programları', 'Street Fighter II: The Animated Movie filminin ana müziği.', 'https://www.youtube.com/watch?v=oBE4lGvGUVg', 'https://www.youtube.com/watch?v=oBE4lGvGUVg', '勇気と愛が世界を救う　なんて絶対嘘だね
+('恋しさと せつなさと 心強さと', '篠原涼子 with t.komuro', 1994, 3, 23, 'Anime ve Çocuk Programları', 'Street Fighter II: The Animated Movie filminin ana müziği.', 'https://www.110107.com/files/6/freepage/ryoko2024/img/MHKL81_JK.jpg', 'https://www.youtube.com/watch?v=oBE4lGvGUVg', '勇気と愛が世界を救う　なんて絶対嘘だね
 清く正しく美しく　なんてなれるわけない
 今の時代を生き抜くためには　やっぱりお金
 愛だって必要だけど　それだけじゃお腹は空くの
@@ -866,7 +866,7 @@ Fall In Love　ロマンスの神様
 Sosyal Durum: 1994''te Japonya''da kadınlar iş hayatında ve toplumda daha iddialı bir konuma gelmeye başlamıştı. "Herkesden daha güçlü olmak istiyordum" sözü, bu yeni "ayakları üzerinde duran kadın" modelini temsil eder.
 Teknolojik/Kültürel Estetik: Tetsuya Komuro’nun dijital ve hızlı müzik altyapısı, Japonya’nın teknolojik modernleşmesini ve 90’ların "Eurobeat/Dance" çılgınlığını yansıtır.
 Duygusal Çelişki: Dışarıya karşı güçlü ve soğuk duran kadının, iç dünyasında yaşadığı "setsunasa" (hüzünlü özlem), toplumsal baskılar ile bireysel arzular arasındaki çatışmanın bir sembolüdür.'),
-('Don''t Leave Me', 'B''z', 1994, 4, 24, NULL, NULL, 'https://www.youtube.com/watch?v=8vU_SZFi_2E', 'https://www.youtube.com/watch?v=8vU_SZFi_2E', 'いつもあんなに 冷たくしてた
+('Don''t Leave Me', 'B''z', 1994, 4, 24, NULL, NULL, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmlloKN3ugc1TJ2hBei7EtNNNY5W3tozId3g&s', 'https://www.youtube.com/watch?v=8vU_SZFi_2E', 'いつもあんなに 冷たくしてた
 それなのに 何故 今夜は
 こんなに 激しく抱きしめ
 離さない あなたがいるの
@@ -901,7 +901,7 @@ Duygusal Çelişki: Dışarıya karşı güçlü ve soğuk duran kadının, iç 
 Ekonomik Yansıma: "Parayla çözülen aşk oyunu" (Game of Love) ve "arzuya göre yaşamak" ifadeleri, 80''lerin sonundaki aşırı tüketim ve etik değerlerin yitirildiği Balon dönemine yönelik bir özeleştiridir.
 Karanlık Gerçekçilik: "Geri dönüşü olmayan hayatı şimdi ilk kez geriye bakarak görüyorum" dizesi, partinin bittiğini ve geride sadece "身を切り血を流す" (vücudu kesip kan akıtan) cinsten gerçek bir acının kaldığını anlatır.
 Psikolojik Durum: Şarkıdaki sert ve karanlık hava, Japon toplumunun refah günlerinden sonra düştüğü "İyileşmesi zor yara" (Pain) hissini ve içine girilen depresif süreci simgeler.'),
-('空と君のあいだに', '中島みゆき', 1994, 5, 25, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Meşhur Ienakiko (Evsiz Çocuk) dizisinin müziği.', 'https://www.youtube.com/watch?v=U2jEWTrExsg', 'https://www.youtube.com/watch?v=U2jEWTrExsg', '惜しくない 君を失っても本気で思った
+('空と君のあいだに', '中島みゆき', 1994, 5, 25, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Meşhur Ienakiko (Evsiz Çocuk) dizisinin müziği.', 'https://assets.st-note.com/production/uploads/images/148691911/rectangle_large_type_2_0b9c007ee2a19a92d0616437841f79aa.jpeg?width=1280', 'https://www.youtube.com/watch?v=U2jEWTrExsg', '惜しくない 君を失っても本気で思った
 いい気分で坂を転がり 欲にまかして
 生きてゆくのは意外と簡単な GAME OF LOVE
 コインひとつで片がつくなら
@@ -929,7 +929,7 @@ IT''S TOO LATE 君の代わりは
 Toplumsal Durum: Meşhur Ienakiko (Evsiz Çocuk) dizisinin müziği olan bu şarkı, ekonomik krizin vurduğu parçalanmış aileleri, ev içi şiddeti ve yoksulluğu temsil eder. "İnanılacak hiçbir şey kalmadıysa bana inan" dizesi, kurumsal ve sosyal yapıların çöktüğü bir ortamda sığınılan son kaleyi (bireysel sadakat) anlatır.
 Ahlaki Dönüşüm: "Sen güleceksen ben kötü biri bile olurum" vurgusu, hayatta kalmanın o kadar zorlaştığı bir Japonya''yı tasvir eder ki, etik değerlerin (iyi/kötü) bile kişisel hayatta kalma ve koruma içgüdüsünün gerisinde kaldığını gösterir.
 Kolektif Acı: Şehirdeki "soğuk yağmur" metaforu, toplumun genelinde hissedilen çaresizlik ve dışlanmışlık hissinin şiirsel bir dışavurumudur.'),
-('LOVE LOVE LOVE', 'DREAMS COME TRUE', 1995, 1, 26, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Aishiteiru to Ittekure dizisinin müziği.', 'https://www.youtube.com/watch?v=kEPznDgVv8w', 'https://www.youtube.com/watch?v=kEPznDgVv8w', '君が涙のときには 僕は側にいたい
+('LOVE LOVE LOVE', 'DREAMS COME TRUE', 1995, 1, 26, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Aishiteiru to Ittekure dizisinin müziği.', 'https://upload.wikimedia.org/wikipedia/en/0/0c/DreamsComeTrueLoveLoveLove.png', 'https://www.youtube.com/watch?v=kEPznDgVv8w', '君が涙のときには 僕は側にいたい
 君が笑顔のときには 僕は遠くで見ていたい
 冷たい雨に打たれて 震えているときには
 僕の服を脱がせて 君に着せてあげたい
@@ -949,7 +949,7 @@ Kolektif Acı: Şehirdeki "soğuk yağmur" metaforu, toplumun genelinde hissedil
 Sosyal Durum: 1995 yılı Japonya için travmatik bir yıldı (Büyük Hanshin Depremi ve Aum Şinrikyo saldırısı). Bu şarkıdaki aşırı sadelik ve çocuksu "Lu Lu Lu" mırıltıları, toplumun karmaşadan kaçıp en saf, en temel duygulara sığınma ihtiyacını yansıtır.
 Kültürel Değişim: Japon kültüründe "Seni seviyorum" (Ai shiteru) demek tarihsel olarak zordur. Şarkının bu kelimeyi defalarca tekrarlaması, duyguların artık dolaylı yollarla değil, doğrudan ve dürüstçe ifade edilmeye başlandığı yeni bir dönemi simgeler.
 Psikolojik Durum: "Neden söyleyemiyorum?" sorusu, modernleşen ve bireyselleşen toplumda insanların fiziksel olarak yakın olsa da duygusal olarak birbirine ulaşmakta yaşadığı engelleri betimler.'),
-('WOW WAR TONIGHT～時には起こせよムーヴメント', 'H Jungle With t', 1995, 2, 27, NULL, NULL, 'https://www.youtube.com/watch?v=jKKr98nmves', 'https://www.youtube.com/watch?v=jKKr98nmves', 'ねぇ どうして すごくすごく好きなこと
+('WOW WAR TONIGHT～時には起こせよムーヴメント', 'H Jungle With t', 1995, 2, 27, NULL, NULL, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAUUjqlPsrV50J5pJd4AEjLidvy3t-HqEFEw&s', 'https://www.youtube.com/watch?v=jKKr98nmves', 'ねぇ どうして すごくすごく好きなこと
 ただ 伝えたいだけなのに ルルルルル
 うまく言えないんだろう
 ねぇ どうして 涙が出ちゃうんだろう
@@ -973,7 +973,7 @@ LOVE LOVE LOVE', 'Tema: Salaryman (Maaşlı Çalışan) Melankolisi ve Dayanış
 Ekonomik/Sosyal Durum: Balon ekonomisi sonrası durgunluğa giren Japonya''da, her gün aynı tempoda çalışan "Salaryman" kuşağının yorgunluğunu temsil eder. "Yan yana oturup içmek" ve "bir anlığına durup beklemek", durmak bilmeyen kurumsal makinenin içinde nefes alma çabasıdır.
 Toplumsal Psikoloji: Şarkıdaki "Hareket başlat" (Movement) çağrısı, dış dünyadaki durgunluğa karşı bireyin içsel dünyasında bir devrim yapma arzusudur. "Yarının rüzgarı yarın eser" ifadesi, geleceğin belirsizleştiği bir dönemde duyulan tevekkülü yansıtır.
 Kültürel Etki: Bir komedyen tarafından seslendirilmesi, eğlence sektörünün toplumsal bir moral kaynağı ve "sıradan insanın sesi" haline geldiğini gösterir.'),
-('HELLO', '福山雅治', 1995, 3, 28, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Saikou no Kataomoi dizisinin müziği.', 'https://www.youtube.com/watch?v=lcyo_uqYnQk', 'https://www.youtube.com/watch?v=lcyo_uqYnQk', 'たまにはこうして肩を並べて飲んで
+('HELLO', '福山雅治', 1995, 3, 28, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Saikou no Kataomoi dizisinin müziği.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD0c8sUtvR6EO401SqXhkrkLFIAWvF10t1Ug&s', 'https://www.youtube.com/watch?v=lcyo_uqYnQk', 'たまにはこうして肩を並べて飲んで
 ほんの少しだけ立ち止まってみたいよ
 純情な感情は空回り
 いつも通りの朝が来る
@@ -1012,7 +1012,7 @@ WOW WOW WAR TONIGHT', 'Tema: Teknolojiyle Şekillenen Romantizm ve Savunma Mekan
 Sosyal Durum: "Gece 01:00''de telefonu kapattıktan sonra" vurgusu, 90''larda ev telefonları ve çağrı cihazlarının (pagers) romantik ilişkilerdeki merkezi rolünü gösterir. İletişimin hızlanmasıyla aşkın getirdiği heyecan ve anksiyete artmıştır.
 Psikolojik Dönüşüm: "Bir daha kimseyi sevmeyeceğim diye karar vermiştim" dizesi, ekonomik ve sosyal istikrarsızlığın bireylerde yarattığı "duygusal kapanma" eğilimini anlatır. Kalbi koruma güdüsü ile bağlanma arzusu arasındaki çatışmayı yansıtır.
 Bireysellik: Şarkı, 90''ların ortasında yükselen "havalı ama kırılgan" erkek imajının (Ikemen kültürünün öncüsü) bir temsilidir.'),
-('Tomorrow never knows', 'Mr.Children', 1995, 4, 29, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Wakamono no Subete dizisinin müziği.', 'https://www.youtube.com/watch?v=Nxwt_s1lM04', 'https://www.youtube.com/watch?v=Nxwt_s1lM04', 'そんなはずはないさ それはわかってる
+('Tomorrow never knows', 'Mr.Children', 1995, 4, 29, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Wakamono no Subete dizisinin müziği.', 'https://i.ytimg.com/vi/TlSX2jZ2qWw/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAAnl2zX1meBE7jcefv5AX88_vDAg', 'https://www.youtube.com/watch?v=Nxwt_s1lM04', 'そんなはずはないさ それはわかってる
 25時 君の電話 切った後で
 受話器を置く手が 少し震えてる
 恋に落ちた 音が聞こえた
@@ -1061,7 +1061,7 @@ HELLO... HELLO...
 Toplumsal Durum: "Belirlenmiş rotadan çıkmaktan korkmak" (Kitei no rosen), Japonya''nın geleneksel ömür boyu istihdam ve doğrusal kariyer yolunun artık güvenli olmadığını hissettirir. Toplum, saptığı bu yeni yolda yönünü kaybetmiştir.
 Ekonomik Gerçekçilik: "Birisi için yaşasan da karşılığını alamazsın; sadece bugün için yaşamakla yetiniyorum" sözü, Japonya''nın fedakarlık üzerine kurulu kolektif yapısından bireysel hayatta kalma (survivalism) moduna geçişini net bir şekilde özetler.
 Kültürel Nihilizm: Yarının bilinmezliği (Tomorrow never knows), 80''lerdeki "parlak gelecek" vizyonunun yerini alan belirsizlik ve iyileşmeyen yaralarla (Kizuato) yaşamayı öğrenme sürecidir.'),
-('シーソーゲーム～勇敢な恋の歌～', 'Mr.Children', 1995, 5, 30, NULL, NULL, 'https://www.youtube.com/watch?v=mOJIchNt3RY', 'https://www.youtube.com/watch?v=mOJIchNt3RY', 'とどまる事を知らない時の中で
+('シーソーゲーム～勇敢な恋の歌～', 'Mr.Children', 1995, 5, 30, NULL, NULL, 'https://i.ytimg.com/vi/mOJIchNt3RY/maxresdefault.jpg', 'https://www.youtube.com/watch?v=mOJIchNt3RY', 'とどまる事を知らない時の中で
 いくつもの移りゆく街並みを眺めていた
 幼な過ぎて消えた帰らぬ夢の面影を
 すれ違う人波に重ねては
@@ -1094,7 +1094,7 @@ Tomorrow never knows...', 'Tema: Alaycılık (Cynicism) ve Gerçeklik Arasında 
 Sosyal Durum: "İdealleri atıp gerçekliğe teslim olmak akıllıca bir yaşam yoludur" dizesi, Balon sonrası gençliğin yaşadığı derin hayal kırıklığını ve alaycı (sinik) dünya görüşünü yansıtır.
 Kültürel Dinamizm: Aşkın bir "Tahterevalli Oyunu" (Seesaw Game) olarak tanımlanması, ilişkilerin artık sadece duygusal değil, aynı zamanda güç dengeleri ve "hesaplamalar" (dasan) üzerinden yürüdüğü bir toplumu betimler.
 Bireysel Direniş: Şarkı, tüm bu hesapçı ve yorgun dünyaya rağmen, "aptalca" bile olsa gerçek bir bağ kurma isteğinin (勇敢な恋 - Cesur aşk) birey için hala tek çıkış yolu olduğunu savunur.'),
-('名もなき詩', 'Mr.Children', 1996, 1, 31, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Pure dizisinin müziği.', 'https://www.youtube.com/watch?v=gj5Nu6feFTQ', 'https://www.youtube.com/watch?v=gj5Nu6feFTQ', '愛想尽かして 理想を捨てて 実状に身を委ねて あきらめるのが 賢い生き方と 自分をなだめてきた 不意に誰かに 心を奪われ すべてが輝き出す そんな魔法に かけられた僕は もう後戻りできない
+('名もなき詩', 'Mr.Children', 1996, 1, 31, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Pure dizisinin müziği.', 'https://img.hmv.co.jp/image/jacket/400/07/7/8/516.jpg', 'https://www.youtube.com/watch?v=gj5Nu6feFTQ', '愛想尽かして 理想を捨てて 実状に身を委ねて あきらめるのが 賢い生き方と 自分をなだめてきた 不意に誰かに 心を奪われ すべてが輝き出す そんな魔法に かけられた僕は もう後戻りできない
 恋なんて 勝ち負けじゃないけど シーソーゲーム 勇敢な恋の歌 君の笑顔が 僕のすべてさ 揺れ動くマインド 止まらない
 恋の駆け引き 打算を越えて 真実の愛を探す 傷つくことも 恐れずに進もう 君を幸せにしたい 君のすべてを 独り占めしたい そんな願いが溢れる 今この瞬間 抱きしめ合えたら 世界は僕らのもの
 恋なんて 勝ち負けじゃないけど シーソーゲーム 勇敢な恋の歌 君の笑顔が 僕のすべてさ 揺れ動くマインド 止まらない
@@ -1105,7 +1105,7 @@ Wow...
 Toplumsal Durum: 1996 yılı, Japonya’da "kendin olma" (jibun-rashisa) takıntısının bir "hapishaneye" dönüştüğü dönemi anlatır. Şarkıdaki "Kendi yarattığın ''kendinlik'' kafesi içinde çırpınmak" dizesi, bireyin toplumsal beklentiler ile özgürlük arayışı arasında sıkışıp kalmasını betimler.
 Bireyselleşme ve Ego: "Herkesin sadece kendisini sevdiği bir çağ" vurgusu, kolektif toplum yapısının çözülüp yerini çıplak bir egoizme ve hayatta kalma güdüsüne bıraktığını gösterir. Artık başkalarını incitmenin "kalp ağrıtmadığı" bir dönemden bahsedilir; bu da toplumsal empatinin zayıfladığına bir atıftır.
 Psikolojik Durum: "Aşk maskesi takıp yaklaşan kim?" sorusu, ekonomik ve sosyal güvensizliğin insanlar arasındaki samimiyete duyulan güveni nasıl zedelediğini yansıtır.'),
-('DEPARTURES', 'globe', 1996, 2, 32, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'JR SKISKI (Tren yolu/Kayak) reklamlarının unutulmaz müziği.', 'https://www.youtube.com/watch?v=kMs3JIXeJ0Q', 'https://www.youtube.com/watch?v=kMs3JIXeJ0Q', 'ちょっとぐらいの汚れ物ならば 残さず全部食べてやる
+('DEPARTURES', 'globe', 1996, 2, 32, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'JR SKISKI (Tren yolu/Kayak) reklamlarının unutulmaz müziği.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSceWr7z4PJtGqnGw-LSmZHgsitLt_7pB9Bhw&s', 'https://www.youtube.com/watch?v=kMs3JIXeJ0Q', 'ちょっとぐらいの汚れ物ならば 残さず全部食べてやる
 Oh darlin 君は誰 真実を握りしめる
 君が僕を疑ってるなら この喉を切ってくれてやる
 Oh darlin 僕はノータリン 大切な物をいただくよ
@@ -1158,7 +1158,7 @@ Oh darlin 僕はノータリン 大切な物をいただくよ', 'Tema: Dijital 
 Kültürel ve Teknolojik Durum: Tetsuya Komuro’nun (TK) "dijital sound"u, 90’ların teknolojik patlamasını temsil ederken, sözlerdeki derin yalnızlık bu hızlı gelişimin insani bedelini anlatır. "Sonsuz kar" imgesi, ekonomik durgunluğun getirdiği donukluk ve durağanlık hissini simgeler.
 Sosyal İlişkiler: Şarkı boyunca süren "bekleme" hali, geleceğin belirsizleştiği bir Japonya’da bireylerin artık büyük hedefler peşinde koşmak yerine, sadece bir "mucizeye" veya "birine kavuşma" umuduna tutunmasını yansıtır.
 Gelecek Algısı: "Yol üzerinde kaybolmak ama yine de ilerlemek", Kayıp On Yıl içindeki gençliğin yön duygusunu yitirmiş olsa da hayata devam etme çabasını gösterir.'),
-('LA・LA・LA LOVE SONG', '久保田利伸 with NAOMI CAMPBELL', 1996, 3, 33, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Bir diğer efsane dizi olan Long Vacation''ın müziği.', 'https://www.youtube.com/watch?v=YZ6wH-MqZvM', 'https://www.youtube.com/watch?v=YZ6wH-MqZvM', 'どこまでも 限りなく 降りつもる雪と
+('LA・LA・LA LOVE SONG', '久保田利伸 with NAOMI CAMPBELL', 1996, 3, 33, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Bir diğer efsane dizi olan Long Vacation''ın müziği.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnXZJKC4zcXnE_NvL4mU-I4wHSXhZuMpKwww&s', 'https://www.youtube.com/watch?v=YZ6wH-MqZvM', 'どこまでも 限りなく 降りつもる雪と
 あなたへの想い 少しずつ 重なってゆく
 ずっと ずっと 見つめていたい
 どこまでも 限りなく 降りつもる雪と
@@ -1203,7 +1203,7 @@ Gelecek Algısı: "Yol üzerinde kaybolmak ama yine de ilerlemek", Kayıp On Yı
 Küreselleşme: Japon bir sanatçının dünya çapında bir süpermodel (Naomi Campbell) ile işbirliği yapması, Japonya’nın ekonomik durgunluğa rağmen kültürel olarak dünyaya açılma ve Batı tarzı bir "cool" imaj yaratma arzusunu temsil eder.
 Kentsel Yaşam Tarzı: Meşhur Long Vacation dizisinin müziği olarak, "Trendy Drama" kültürünün zirvesini yansıtır. Şık apartman daireleri, şehir köşeleri ve romantik bir "Merry-go-round" (atlıkarınca) metaforu, zorlu ekonomik gerçeklerden lüks ve stilize bir aşka sığınmayı anlatır.
 Psikolojik Durum: "Dünya gülse de seni seveceğim" dizesi, dış dünyadaki (ekonomik/sosyal) kaosa karşı iki kişilik küçük bir dünya kurma idealini pekiştirir.'),
-('チェリー', 'スピッツ', 1996, 4, 34, NULL, NULL, 'https://www.youtube.com/watch?v=Eze6-eHmtJg', 'https://www.youtube.com/watch?v=Eze6-eHmtJg', 'まわれ まわれ メリーゴーランド
+('チェリー', 'スピッツ', 1996, 4, 34, NULL, NULL, 'https://i.ytimg.com/vi/Eze6-eHmtJg/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-BIAC4AOKAgwIABABGGUgZShlMA8=&rs=AOn4CLAX-4dAt5b7sBhR91rjWhG6vhQLcw', 'https://www.youtube.com/watch?v=Eze6-eHmtJg', 'まわれ まわれ メリーゴーランド
 もう止まらないように
 動き出した メロディ
 LA･LA･LA･LA･LA LOVE SONG
@@ -1254,7 +1254,7 @@ LA･LA･LA･LA･LA LOVE SONG', 'Tema: Yeni Başlangıçlar ve "Kirli" Gerçe
 Toplumsal Değişim: "Kirli ellerle yazılan mektup" ve "el değmiş (eskimiş) kelimeler", 80’lerin o parıltılı, yapay ve steril mükemmeliyetçiliğinin reddidir. 90’ların ortasında daha doğal, kusurlu ama samimi bir estetik anlayışının (Alternative/Indie ruhu) yükselişini gösterir.
 Bireysel Özgürlük: "Sonunda özgürleşmiş gibi hissetmek", toplumsal baskılardan ve "belirlenmiş yollardan" sapmanın getirdiği o korkutucu ama rahatlatıcı yalnızlığı anlatır.
 Gelecek Kaygısı: "Hayal ettiğimden daha gürültülü bir gelecek beni bekliyor" dizesi, bilgi çağının ve teknolojik karmaşanın (internet ve cep telefonlarının yaygınlaşması) yarattığı belirsiz ve gürültülü atmosferi sezinletir.'),
-('花－Memento-Mori－', 'Mr.Children', 1996, 5, 35, NULL, NULL, 'https://www.youtube.com/watch?v=mdo-oEZ5_24', 'https://www.youtube.com/watch?v=mdo-oEZ5_24', '君を忘れない 曲がりくねった道を行く
+('花－Memento-Mori－', 'Mr.Children', 1996, 5, 35, NULL, NULL, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5yrAg0lvTTb2UybRgGL4kXIYnKhQ0c1XdZQ&s', 'https://www.youtube.com/watch?v=mdo-oEZ5_24', '君を忘れない 曲がりくねった道を行く
 産まれたての太陽と 夢を渡る黄色い砂
 二度と戻れない くすぐり合って転げた日
 きっと 想像した以上に 騒がしい未来が僕を待ってる
@@ -1277,7 +1277,7 @@ Gelecek Kaygısı: "Hayal ettiğimden daha gürültülü bir gelecek beni bekliy
 Sosyal Durum: "Aynı yaştaki dostların aile kurması" dizesi, geleneksel yaşam rotalarının (evlilik, aile) hala bir baskı unsuru olduğunu ancak ekonomik krizle birlikte bu rotanın herkes için mümkün olmadığını veya "farklı yaşam tarzlarının" (jinseikan wa samazama) kabul edilmeye başlandığını gösterir.
 Felsefi Derinlik: Pop bir şarkının adında "Memento Mori" (ölümü hatırla) kavramının kullanılması, refah toplumundan "hayatta kalma" (survival) toplumuna geçişin yarattığı varoluşsal krizi simgeler.
 Ekonomik Mücadele: "Biraz risk alıp elde etmek istediğim aşk" vurgusu, artık hiçbir şeyin garanti olmadığı bir Japonya’da, mutluluk için bile bedel ödenmesi ve risk alınması gerektiği gerçeğini yansıtır. "Yenilmemek ve solmamak için" çabalamak, 1996 Japonya’sının kolektif mottosudur.'),
-('CAN YOU CELEBRATE?', '安室奈美恵', 1997, 1, 36, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Virgin Road dizisinin müziği.', 'https://www.youtube.com/watch?v=W_M2QP5fL_I', 'https://www.youtube.com/watch?v=W_M2QP5fL_I', 'ため息色した 通い慣れた道
+('CAN YOU CELEBRATE?', '安室奈美恵', 1997, 1, 36, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Virgin Road dizisinin müziği.', 'https://i.scdn.co/image/ab67616d0000b273c8e99855dff800ed6c2726b9', 'https://www.youtube.com/watch?v=W_M2QP5fL_I', 'ため息色した 通い慣れた道
 人混みの中へ 吸い込まれてく
 消えてった小さな夢を なんとなくね 数えて
 同年代の友人達が 家族を築いてく
@@ -1300,7 +1300,7 @@ Ekonomik Mücadele: "Biraz risk alıp elde etmek istediğim aşk" vurgusu, artı
 Sosyal Durum: 1997 yılı, Namie Amuro’nun Japon genç kadınları üzerindeki mutlak hakimiyetinin ("Amura" akımı) zirvesidir. Bu şarkı, Japonya’da modern ve batılı tarzda düğünlerin (Wedding boom) marşı haline gelmiştir. Genç nesil, ekonomik belirsizliğin ortasında "evlilik ve sadakat" gibi geleneksel değerlerde bir güvenlik limanı aramaktadır.
 Kültürel İkon: Amuro’nun kendi hayatındaki değişimler (evlilik ve hamilelik), hayranları için "bağımsız ama aile kurabilen kadın" modelini yaratmıştır. Şarkıdaki "uzun süre beklettiğim için üzgünüm" ifadesi, kariyer ve özel hayat arasındaki dengeyi bulma çabasını yansıtır.
 Psikolojik Durum: "Sonsuza dek birbirimizi seveceğiz" vurgusu, sürekli değişen ve sarsılan Japon toplumunda kalıcı bir bağa duyulan derin özlemi simgeler.'),
-('硝子の少年', 'KinKi Kids', 1997, 2, 37, NULL, NULL, 'https://www.youtube.com/watch?v=TYhWV4H83sU', 'https://www.youtube.com/watch?v=TYhWV4H83sU', 'Can you celebrate?
+('硝子の少年', 'KinKi Kids', 1997, 2, 37, NULL, NULL, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT52O-pMKpNkY5FJ_gjn6LWM0RTqoQJ8HXsmQ&s', 'https://www.youtube.com/watch?v=TYhWV4H83sU', 'Can you celebrate?
 Can you kiss me tonight?
 We will love each other forever
 長い間 待たせてごめん
@@ -1340,7 +1340,7 @@ Can you celebrate?', 'Tema: Post-Balon Gençliğinin Kırılganlığı ve Güven
 Toplumsal Psikoloji: Şarkının ana metaforu olan "Cam Çocuk" (Garasu no shounen), 90’ların sonunda geleceğe dair kaygı taşıyan Japon gençliğinin sembolüdür; parlak ama her an kırılmaya hazır. "Dünya yalanlara boyanmış olsa da" dizesi, dönemin siyasi ve ekonomik skandallarıyla sarsılan toplumun kurumlara duyduğu güvensizliği yansıtır.
 Nostalji ve Gerçeklik: 70''lerin estetiğini (Tatsuro Yamashita bestesi) 90''ların hüznüyle birleştiren bu şarkı, "hiçbir şeyin eskisi gibi saf olmadığını" hissettiren bir kuşağın sesidir.
 Sembolizm: Parmaktaki yüzüğün bir "silah" olarak tanımlanması, ilişkilerin bile bir statü ve güç savaşına dönüştüğü materyalist dünyaya bir eleştiridir.'),
-('ひだまりの詩', 'Le Couple', 1997, 3, 38, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Hitotsu Yane no Shita 2 (Aynı Çatı Altında) dizisinin müziği.', 'https://www.youtube.com/watch?v=kdEb-16-nyo', 'https://www.youtube.com/watch?v=kdEb-16-nyo', '雨が踊るバス・ストップ
+('ひだまりの詩', 'Le Couple', 1997, 3, 38, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Hitotsu Yane no Shita 2 (Aynı Çatı Altında) dizisinin müziği.', 'https://i.ytimg.com/vi/kdEb-16-nyo/sddefault.jpg', 'https://www.youtube.com/watch?v=kdEb-16-nyo', '雨が踊るバス・ストップ
 君は誰かに抱かれ
 立ちつくす僕のこと
 見ないふりした
@@ -1392,7 +1392,7 @@ Stay with me 硝子の少年
 Kültürel Durum: 90’ların sonuna doğru Japonya’da "Iyashi" yani iyileşme/huzur akımı başlamıştır. Büyük teknolojik patlamaların ve ekonomik krizin ardından yorulan halk, bu şarkıdaki gibi akustik, yumuşak ve doğal tınılara yönelmiştir.
 Bireysel Yalnızlık: Şarkıdaki "yalnız yaşamaya karar verdiğim o günden beri" dizesi, kentsel yalnızlığın artık bir hayat biçimi haline geldiğini gösterir. Birine ulaşma isteği (mektupların geri dönmesi), fiziksel yakınlığa rağmen duygusal kopukluğu anlatır.
 Sosyal Psikoloji: Şehrin değişen manzarasında teselliyi doğada (güneş ışığı, bahar dalları) aramak, aşırı endüstrileşmiş Japonya’da insanın özüne dönme ihtiyacını temsil eder.'),
-('FACE', 'globe', 1997, 4, 39, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Kanojo tachi no Kekkon dizisinin müziği.', 'https://www.youtube.com/watch?v=3djg2YAblk8', 'https://www.youtube.com/watch?v=3djg2YAblk8', '逢えなくなって どれくらい経つのでしょう
+('FACE', 'globe', 1997, 4, 39, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Kanojo tachi no Kekkon dizisinin müziği.', 'https://m.media-amazon.com/images/I/41FaJrK0pwL._UF894,1000_QL80_.jpg', 'https://www.youtube.com/watch?v=3djg2YAblk8', '逢えなくなって どれくらい経つのでしょう
 出した手紙も 今朝ポストに舞い戻った
 窓辺に揺れる 目を覚ました若葉のように
 いつかあなたに 逢える日が来るのを待ってる
@@ -1418,7 +1418,7 @@ Sosyal Psikoloji: Şehrin değişen manzarasında teselliyi doğada (güneş ı�
 Kentsel Yaşam: "Eve dönüşte kapıyı tek başına açmak" ve "ayna karşısındaki kendinle yüzleşmek", büyük metropollerde (Tokyo gibi) yaşayan bireyin mutlak yalnızlığını en çıplak haliyle sunar.
 Sosyal Gerçekçilik: Şarkıdaki "deneyimlerin engel olması" ve "öğrencilerin dertsiz neşesine duyulan gıpta", yetişkin Japon toplumunun ekonomik sorumluluklar altında nasıl ezildiğini ve duygusal olarak nasıl katılaştığını (fossilization) gösterir.
 Cinsiyet Rolleri: "Sadece ağlamak veya ısırmak kadınlık değildir" vurgusu, duygularını bastırmak zorunda kalan ama aynı zamanda güçlü durmaya çalışan çalışan kadının (OL - Office Lady) portresidir.'),
-('STEADY', 'SPEED', 1997, 5, 40, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Itazura na Kiss (1996 versiyonu) dizisinin müziği.', 'https://www.youtube.com/watch?v=xm8Hyk3oGS4', 'https://www.youtube.com/watch?v=xm8Hyk3oGS4', '太陽が飲まれてく
+('STEADY', 'SPEED', 1997, 5, 40, 'TV Dizileri (Dorama) - "Trendy Drama" Dönemi', 'Itazura na Kiss (1996 versiyonu) dizisinin müziği.', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYxC0SP7KFExZaFLm97QwPMi_EpMRnQnoUMQ&s', 'https://www.youtube.com/watch?v=xm8Hyk3oGS4', '太陽が飲まれてく
 夜がときどき 強がり
 晴れた日は 月明かり
 自分の逃げ道を知ってる
@@ -1495,7 +1495,7 @@ I see the sky
 Gençlik Patlaması: SPEED gibi çok genç yaştaki (ortaokul seviyesi) idol gruplarının yükselişi, Japon pop kültürünün hedef kitlesinin ve ikonlarının giderek gençleştiğini gösterir.
 Toplumsal Yabancılaşma: "Dünya bize düşman olsa bile" dizesi, 90''ların sonundaki gençlerin kendilerini yetişkin dünyasından ve katı toplumsal kurallardan ne kadar dışlanmış hissettiklerini anlatır.
 Duygusal Yoğunluk: Şarkıdaki "Steady" (istikrarlı/sabit) vurgusu, her şeyin geçici olduğu, işlerin ve ekonominin sarsıldığı bir dönemde gençlerin tek tutunacak dal olarak "mutlak aşkı" görmelerini simgeler.'),
-('誘惑', 'GLAY', 1998, 1, 41, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'TDK kaset reklamları.', 'https://www.youtube.com/watch?v=fGlDHwlq5SQ', 'https://www.youtube.com/watch?v=fGlDHwlq5SQ', 'Dreamin'' Day and Night...
+('誘惑', 'GLAY', 1998, 1, 41, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'TDK kaset reklamları.', 'https://i.ytimg.com/vi/fGlDHwlq5SQ/maxresdefault.jpg', 'https://www.youtube.com/watch?v=fGlDHwlq5SQ', 'Dreamin'' Day and Night...
 はじめての恋は 終わることのない
 果てしない夢を 見せてくれる
 街の灯りが 滲んで見える
@@ -1528,7 +1528,7 @@ Dreamin'' Day and Night...
 Sosyal Durum: 1998 yılı, Japonya’da ekonomik durgunluğun en ağır hissedildiği ve sosyal huzursuzluğun arttığı bir yıldı. Şarkıdaki "Her şeyin delice ve canlı bir şekilde paramparça oluşunu duymak istiyorum" dizesi, çökmekte olan ekonomik sistem ve eski toplumsal değerlerin yarattığı yıkımın bir estetiğe dönüştürülmesidir.
 Bireysel Tavır: "Yalanlara da gerçeğe de gerek yok" vurgusu, siyasi skandallar ve kurumsal iflaslarla sarsılan halkın rasyonel dünyaya olan güvenini kaybettiğini gösterir. Bu nihilistik ortamda birey, tek gerçekliği fiziksel temasta ve anlık tutkuda aramaktadır.
 Kültürel Estetik: GLAY''in temsil ettiği "Visual Kei" ve rock patlaması, disiplinli Japon toplumunda bir "patlama" ve "isyan" aracı olarak işlev görmüştür.'),
-('夜空ノムコウ', 'SMAP', 1998, 2, 42, 'Sinema Filmleri ve Varyete Programları', 'SMAP üyelerinin kendi programı olan SMAP×SMAP''ın sembolik kapanış şarkılarından biridir.', 'https://www.youtube.com/watch?v=18MzIfv1OD0', 'https://www.youtube.com/watch?v=18MzIfv1OD0', '時に愛は二人を試してる Because I love you
+('夜空ノムコウ', 'SMAP', 1998, 2, 42, 'Sinema Filmleri ve Varyete Programları', 'SMAP üyelerinin kendi programı olan SMAP×SMAP''ın sembolik kapanış şarkılarından biridir.', 'https://i.ytimg.com/vi/urc5J-iAX-s/sddefault.jpg?v=60b1aeb7', 'https://www.youtube.com/watch?v=18MzIfv1OD0', '時に愛は二人を試してる Because I love you
 キワどい視線を振り切って WOW
 嘘も真実も駆け引きさえもいらない
 今はただ君を抱きしめたい
@@ -1556,7 +1556,7 @@ Kültürel Estetik: GLAY''in temsil ettiği "Visual Kei" ve rock patlaması, dis
 Ekonomik/Sosyal Durum: Bu şarkı, Balon Ekonomisi sonrası "Kayıp On Yıl"ın en önemli marşıdır. "O günden beri bir şeylere inanabildik mi?" sorusu, refah döneminden sonra boşluğa düşen tüm bir neslin ortak sorusudur.
 İş Dünyası ve Rutin: "Birilerinin istediği gibi yaşamaya alışmıştık" ifadesi, katı kurumsal hiyerarşinin (Salaryman kültürü) birey üzerindeki baskısını ve bu düzenden duyulan yorgunluğu anlatır.
 Umudu Yeniden İnşa Etmek: Yıldızlara bakmak ve "en değerli şeylerin hemen yanında olduğunu" fark etmek, büyük ekonomik başarı hayallerinin yerini daha küçük, insani ve manevi değerlere bıraktığı bir toplumsal dönüşümü yansıtır.'),
-('my graduation', 'SPEED', 1998, 3, 43, NULL, NULL, 'https://www.youtube.com/watch?v=mPauNZw0tqs', 'https://www.youtube.com/watch?v=mPauNZw0tqs', 'あれからぼくたちは 何かを信じてこれたかなぁ…
+('my graduation', 'SPEED', 1998, 3, 43, NULL, NULL, 'https://i.scdn.co/image/ab67616d0000b273002460a477ba876fbb0c6393', 'https://www.youtube.com/watch?v=mPauNZw0tqs', 'あれからぼくたちは 何かを信じてこれたかなぁ…
 夜空のむこうには 明日がもう待っている
 だれかの思い通りに 慣れてしまっていたけど
 窓をそっと開けてみる 冬の風のにおいがした
@@ -1578,7 +1578,7 @@ Umudu Yeniden İnşa Etmek: Yıldızlara bakmak ve "en değerli şeylerin hemen 
 Sosyal Durum: 90''ların sonundaki "J-Pop İdol" ve "Okullu Kız (JK)" kültürünün zirvesini temsil eder. "Mezuniyet" sadece bir okul bitişi değil, Japonya''nın eski döneminden tamamen kopup belirsiz bir geleceğe ("Yarından itibaren farklı bir gökyüzü") doğru yaptığı kitlesel geçişin metaforudur.
 Bireysel Güç: "Yalnız olmadığımı biliyorum" ve "Cesareti kanatlara dönüştürmek" gibi ifadeler, ekonomik krizin ortasında büyüyen genç neslin kendi ayakları üzerinde durma çabasını ve dayanışma ihtiyacını simgeler.
 Zaman Algısı: "Dün yaşananlar çok eskiymiş gibi geliyor" dizesi, teknolojik gelişimin (cep telefonları, internetin yaygınlaşması) toplumsal hafızayı ve zaman algısını ne kadar hızlandırdığını gösterir.'),
-('タイミング', 'BLACK BISCUITS', 1998, 4, 44, 'Sinema Filmleri ve Varyete Programları', 'Utanan Desu adlı popüler televizyon varyete programında kurulan grubun şarkısıdır.', 'https://www.youtube.com/watch?v=25YqR5OHXiY', 'https://www.youtube.com/watch?v=25YqR5OHXiY', 'あなたに出逢えてよかった
+('タイミング', 'BLACK BISCUITS', 1998, 4, 44, 'Sinema Filmleri ve Varyete Programları', 'Utanan Desu adlı popüler televizyon varyete programında kurulan grubun şarkısıdır.', 'https://www.billboard-japan.com/common/sys/img/news/00000119/119582/image.jpg', 'https://www.youtube.com/watch?v=25YqR5OHXiY', 'あなたに出逢えてよかった
 ずっと私を支えてくれた
 あなたに届けたい
 My graduation...
@@ -1629,7 +1629,7 @@ My graduation...', 'Tema: Pragmatizm, Bireysellik ve "Yutori" (Gevşeme) Arayı�
 Toplumsal Eleştiri: "Herkes çok meşgul görünüyor, kendi yollarında yürüyorlar" tespiti, Japonya''nın rekabetçi ve stresli şehir hayatına yönelik bir gözlemdir. Şarkı, bu hıza ayak uyduramayan veya "zamanlaması kaymış" olan bireyi dışlamak yerine onu kucaklar.
 Yaşam Felsefesi: "Kendin olmayı unutma" ve "küçük mutluluklar bulmak" vurgusu, Japonya''nın 2000''lere doğru evrileceği "Yutori" (daha az stresli, daha dengeli hayat) felsefesinin erken bir işaretidir.
 Kültürel Renk: Bir televizyon varyete programı aracılığıyla popüler olması, medyanın durgunluk dönemindeki halk için en büyük moral ve eğlence kaynağı olma rolünü pekiştirir.'),
-('SOUL LOVE', 'GLAY', 1998, 5, 45, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Kanebo kozmetik reklamı.', 'https://www.youtube.com/watch?v=vy7sXRCidX4', 'https://www.youtube.com/watch?v=vy7sXRCidX4', '急に冷たくなって あんなに昨日は熱かったのに
+('SOUL LOVE', 'GLAY', 1998, 5, 45, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Kanebo kozmetik reklamı.', 'https://i.ytimg.com/vi/vy7sXRCidX4/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgVSgsMA8=&rs=AOn4CLCNheXP7PH6aD_ra4Qwde9OG9s71Q', 'https://www.youtube.com/watch?v=vy7sXRCidX4', '急に冷たくなって あんなに昨日は熱かったのに
 ほほえみさえも 忘れたような
 そんな横顔 見せられて
 ズレた間の悪さも それが君の「タイミング」
@@ -1652,7 +1652,7 @@ Kültürel Renk: Bir televizyon varyete programı aracılığıyla popüler olma
 Duygusal İklim: Yuuvaku şarkısının aksine, bu parça dönemin "iyileştirici" (healing) tarafını temsil eder. Şehir hayatının karmaşası içinde "bir mucize eseri karşılaşmak", bireyin kaosun ortasında bulduğu tek tutunacak dalın "saf sevgi" olduğunu anlatır.
 Kültürel Kontrast: Sert rock tınılarının altında yatan bu iyimserlik, Japon halkının kriz dönemlerinde bile "parlak günlerin geleceğine" (gökkuşağının ötesindeki ışık) olan inancını canlı tutma çabasını yansıtır.
 Dilin Yetersizliği: "Seni seviyorum diyememek ama duyguların taşması", Japon iletişim kültüründeki (iishin-denshin) derinliği ve kelimelerin artık karmaşıklaşan modern dünyayı anlatmakta yetersiz kaldığını gösterir.'),
-('だんご３兄弟', '速水けんたろう、茂森あゆみ', 1999, 1, 46, NULL, NULL, 'https://www.youtube.com/watch?v=TifE3hqyBfA', 'https://www.youtube.com/watch?v=TifE3hqyBfA', 'ふいに心を奪われたあの日から
+('だんご３兄弟', '速水けんたろう、茂森あゆみ', 1999, 1, 46, NULL, NULL, 'https://i.ytimg.com/vi/rjJKm0t2USY/mqdefault.jpg', 'https://www.youtube.com/watch?v=TifE3hqyBfA', 'ふいに心を奪われたあの日から
 虹の向こうの光へと続く道を
 信じて歩いてゆこう
 待ち焦がれていた 夢のような日々が
@@ -1683,7 +1683,7 @@ Dilin Yetersizliği: "Seni seviyorum diyememek ama duyguların taşması", Japon
 Sosyal Durum: 1999 yılında bir çocuk şarkısının tüm yaş gruplarını kapsayan devasa bir fenomene dönüşmesi, Japonya''nın ekonomik kriz ve sosyal gerginlikten (Kayıp On Yıl''ın sonu) ne kadar yorulduğunu gösterir. Toplum, karmaşık sorunlar yerine "Dango" gibi basit, geleneksel ve masum bir figüre sığınmıştır.
 Aile Yapısı: Şarkıdaki kardeşlerin kişilik özellikleri (sorumlu büyük abi, bencil ortanca, şımartılmış küçük kardeş), Japon toplumundaki klasik kardeş rolleri ve aile hiyerarşisiyle eğlenceli bir dille dalga geçer.
 Kültürel Nostalji: Yüksek teknoloji ve dijitalleşmenin zirvesinde, geleneksel bir Japon tatlısının (Dango) mevsimlerle (çiçek izleme, ay izleme) ilişkilendirilmesi, köklere dönüş arzusunu yansıtır.'),
-('Winter, again', 'GLAY', 1999, 2, 47, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Yine bir JR SKISKI klasiği.', 'https://www.youtube.com/watch?v=IzqLX_KVK0Q', 'https://www.youtube.com/watch?v=IzqLX_KVK0Q', '串に刺さって だんご だんご
+('Winter, again', 'GLAY', 1999, 2, 47, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Yine bir JR SKISKI klasiği.', 'https://i.ytimg.com/vi/IzqLX_KVK0Q/maxresdefault.jpg', 'https://www.youtube.com/watch?v=IzqLX_KVK0Q', '串に刺さって だんご だんご
 三つ並んで だんご だんご
 しょうゆぬられて だんご だんご
 だんご３兄弟
@@ -1718,7 +1718,7 @@ Kültürel Nostalji: Yüksek teknoloji ve dijitalleşmenin zirvesinde, gelenekse
 Sosyal Durum: Şarkıdaki "Şehrin gürültüsünden uzaklaşıp sessiz bir yere varmak" vurgusu, 90''ların sonunda Tokyo merkezli başarı hayalinin yerini alan "yorgunluk" hissini anlatır. Japonlar artık parıltılı şehir ışıklarında değil, köklerinde ve doğada huzur aramaya başlamıştır.
 Kültürel Estetik: Karlar altındaki sessiz yol ve "silinen ayak izleri", ekonomik belirsizliğin getirdiği "yönünü kaybetme" korkusunu ve sadece yanındaki kişiye tutunma (elini bırakmama) güdüsünü simgeler.
 Dayanıklılık: "Donan gökyüzü altında sevgiyi kazımak", Japonya''nın o dönemdeki sert ekonomik iklimine rağmen bireysel ilişkileri koruma konusundaki stoacı kararlılığını temsil eder.'),
-('A', '浜崎あゆみ', 1999, 3, 48, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Bu teklideki Trauma ve monochrome, JT Peach Drink ve Kose kozmetik reklamlarında kullanıldı.', 'https://www.youtube.com/watch?v=Tv3YrEiGzUQ', 'https://www.youtube.com/watch?v=Tv3YrEiGzUQ', 'いつか二人で行きたいね 雪が積もる頃に
+('A', '浜崎あゆみ', 1999, 3, 48, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Bu teklideki Trauma ve monochrome, JT Peach Drink ve Kose kozmetik reklamlarında kullanıldı.', 'https://avex.jp/ayu/assets/images/release_a.jpg?20250418', 'https://www.youtube.com/watch?v=Tv3YrEiGzUQ', 'いつか二人で行きたいね 雪が積もる頃に
 生まれたての愛を刻もう 凍える空の下
 震える手で 何を掴もうとしているの
 傷つく事を 恐れては 何も始まらない
@@ -1744,7 +1744,7 @@ Dayanıklılık: "Donan gökyüzü altında sevgiyi kazımak", Japonya''nın o d
 Toplumsal Psikoloji: Ayumi Hamasaki''nin bu dörtlü teklisi (monochrome, too late, Trauma, End roll), 90''lar sonu Japon gençliğinin ruh halini "Ayumi Çağı" olarak mühürlemiştir. Şarkı isimleri bile toplumdaki genel karamsarlığı ("Monokrom", "Travma", "Bitiş Jeneriği") özetler.
 Bireyin İç Dünyası: "Dünki kendime elveda" ve "Kaybetmekten korkmak yerine elde etme sevinci" gibi sözler, kriz döneminde büyüyen gençlerin yaşadığı derin özgüvensizlik ve "her şey için çok geç" olma korkusuyla başa çıkma çabasıdır.
 Kültürel İkon: Hamasaki, sadece bir şarkıcı değil, duygusal yaralarını (Trauma) açıkça paylaşan ilk büyük ikon olarak, "mükemmel" görünmek zorunda hisseden Japon gençlerine "acı çekmenin sorun olmadığını" gösteren bir sözcüye dönüşmüştür.'),
-('energy flow', '坂本龍一', 1999, 4, 49, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Regain EB (enerji içeceği/vitamin) reklamının "yorgun Japonya''yı iyileştiren" müziği.', 'https://www.youtube.com/watch?v=btyhpyJTyXg', 'https://www.youtube.com/watch?v=btyhpyJTyXg', '浜崎あゆみのシングル「A (ロゴ表記)」には、「monochrome」「too late」「Trauma」「End roll」の4曲が収録されています。それぞれの歌詞の冒頭部分を中心に紹介します。
+('energy flow', '坂本龍一', 1999, 4, 49, 'Reklamlar (CM) - Satış Rekorları Kıranlar', 'Regain EB (enerji içeceği/vitamin) reklamının "yorgun Japonya''yı iyileştiren" müziği.', 'https://www.della.co.jp/cdn/shop/products/OPJ-504_601621b0-365c-4dbc-ad09-8e6e3779c689_777x.jpg?v=1736821935', 'https://www.youtube.com/watch?v=btyhpyJTyXg', '浜崎あゆみのシングル「A (ロゴ表記)」には、「monochrome」「too late」「Trauma」「End roll」の4曲が収録されています。それぞれの歌詞の冒頭部分を中心に紹介します。
 monochrome
 いつか話してくれた
 夢の続きを聞かせて
@@ -1789,7 +1789,7 @@ End roll
 Ekonomik Durum: Bu enstrümantal parçanın 1 numaraya yükselmesi, Japonya tarihinde bir ilktir ve sosyolojik bir alarmdır. "24 saat savaşabilir misin?" sloganıyla büyüyen Japon iş dünyası (Regain CM bağlamı), bu şarkıyla birlikte artık fiziksel ve ruhsal olarak iflas ettiğini kabul etmiştir.
 Kültürel İhtiyaç: Şarkı, Japon halkı için toplu bir "derin nefes alma" seansıdır. Sözlerin olmaması, insanların artık kelimelerle ifade edilemeyecek kadar ağır bir zihinsel yorgunluk yaşadığını ve saf, dingin bir huzura (Energy Flow) ihtiyaç duyduğunu kanıtlar.
 Psikolojik Dönüşüm: Başarı ve büyüme odaklı Japonya''dan, "iyileşme" ve "akışta kalma" odaklı bir Japonya''ya geçişin sembolik başlangıcıdır.'),
-('Automatic', '宇多田ヒカル', 1999, 5, 50, NULL, NULL, 'https://www.youtube.com/watch?v=-9DxpPiE458', 'https://www.youtube.com/watch?v=-9DxpPiE458', '「Energy Flow」は坂本龍一さんによるインストゥルメンタル（ピアノ・ソロ）の楽曲です。
+('Automatic', '宇多田ヒカル', 1999, 5, 50, NULL, NULL, 'https://i.ytimg.com/vi/-9DxpPiE458/maxresdefault.jpg', 'https://www.youtube.com/watch?v=-9DxpPiE458', '「Energy Flow」は坂本龍一さんによるインストゥルメンタル（ピアノ・ソロ）の楽曲です。
 この曲には歌詞はありませんが、1999年にシングル『ウラBTTB』の収録曲としてリリースされ、インストゥルメンタル曲として史上初めてオリコンチャートで1位を記録するという社会現象を巻き起こしました。
 当時、CM（三共「リゲインEB錠」）で使用されたこともあり、多くの人々に「癒やし」を与えた名曲として今も愛され続けています', 'Tema: Dijitalleşme, Bireysellik ve Yeni Milenyumun Sesi
 Kültürel Devrim: 15 yaşındaki bir "returnee"nin (yurt dışından dönen Japon) bu şarkısı, Japon pop müziğinde (J-Pop) R&B dönemini başlatmıştır. Daha sofistike, batılı ve bireysel bir duygu dünyasını temsil eder.
