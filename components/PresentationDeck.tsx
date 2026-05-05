@@ -4,22 +4,29 @@ import { useState, useEffect, useCallback } from 'react';
 import { AnimatePresence } from 'motion/react';
 import { Sun, Moon } from 'lucide-react';
 import { SlideWrapper } from './SlideWrapper';
-import { HomeSlide } from './slides/HomeSlide';
+import { HomeSlide, DecadeOption } from './slides/HomeSlide';
 import { YearIntroSlide } from './slides/YearIntroSlide';
 import { SongsSlide } from './slides/SongsSlide';
 import { SummarySlide } from './slides/SummarySlide';
-import { jpop90sData, Song } from '@/lib/data';
+import { Song, YearWrap, getThemeColorForYear } from '@/lib/data';
+import { supabase } from '@/lib/supabase';
 
 type SlideState = 
-  | { type: 'home' }
-  | { type: 'year-intro'; year: number; dataIndex: number }
+  | { type: 'home'; themeColor?: string }
+  | { type: 'year-intro'; year: number; dataIndex: number; themeColor: string }
   | { type: 'songs'; year: number; dataIndex: number; songs: Song[]; themeColor: string }
   | { type: 'summary'; year: number; dataIndex: number; summary: string; themeColor: string };
 
-export function PresentationDeck() {
+export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: boolean }) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [direction, setDirection] = useState(1);
   const [isLight, setIsLight] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  
+  const [slides, setSlides] = useState<SlideState[]>([{ type: 'home' }]);
+  const [allYearsData, setAllYearsData] = useState<YearWrap[]>([]);
+  const [availableDecades, setAvailableDecades] = useState<DecadeOption[]>([]);
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const html = document.documentElement;
@@ -30,26 +37,105 @@ export function PresentationDeck() {
     }
   }, [isLight]);
 
-  // Flatten the data into a linear sequence of slides
-  const slides: SlideState[] = [{ type: 'home' }];
-  
-  jpop90sData.forEach((yearData, index) => {
-    slides.push({ type: 'year-intro', year: yearData.year, dataIndex: index });
-    slides.push({ 
-      type: 'songs', 
-      year: yearData.year, 
-      dataIndex: index, 
-      songs: yearData.songs,
-      themeColor: yearData.themeColor
+  useEffect(() => {
+    const handleModalState = (e: any) => setIsModalOpen(e.detail.isOpen);
+    window.addEventListener('modal-state', handleModalState);
+    return () => window.removeEventListener('modal-state', handleModalState);
+  }, []);
+
+  // Fetch data from Supabase
+  useEffect(() => {
+    async function fetchData() {
+      const { data: songsData, error: songsError } = await supabase
+        .from('songs')
+        .select('*')
+        .order('release_year', { ascending: true })
+        .order('rank_in_year', { ascending: true });
+
+      const { data: summariesData } = await supabase
+        .from('yearly_summaries')
+        .select('*')
+        .order('year', { ascending: true });
+
+      if (songsData && !songsError) {
+        const yearsMap = new Map<number, YearWrap>();
+        const decadesSet = new Set<number>();
+        
+        songsData.forEach((song) => {
+          const decadeStart = Math.floor(song.release_year / 10) * 10;
+          decadesSet.add(decadeStart);
+
+          if (!yearsMap.has(song.release_year)) {
+            const summaryRow = summariesData?.find(s => s.year === song.release_year);
+            yearsMap.set(song.release_year, {
+              year: song.release_year,
+              summary: summaryRow ? summaryRow.summary : "No summary available.",
+              themeColor: getThemeColorForYear(song.release_year),
+              songs: []
+            });
+          }
+          const yearData = yearsMap.get(song.release_year)!;
+          yearData.songs.push({
+            id: song.id.toString(),
+            title: song.title,
+            artist: song.artist,
+            imageUrl: song.cover_url || `https://picsum.photos/seed/${song.id}/400/400`,
+            cover_url: song.cover_url,
+            tieUp: song.tie_up_details || undefined,
+            tie_up_details: song.tie_up_details,
+            tie_up_category: song.tie_up_category,
+            rank_in_year: song.rank_in_year,
+            overall_rank: song.overall_rank,
+            audioUrl: song.audio_preview_url || undefined,
+            audio_preview_url: song.audio_preview_url,
+            release_year: song.release_year,
+            lyrics: song.lyrics,
+            impact: song.impact,
+          });
+        });
+
+        const sortedYears = Array.from(yearsMap.values()).sort((a, b) => a.year - b.year);
+        setAllYearsData(sortedYears);
+
+        const decades: DecadeOption[] = Array.from(decadesSet).sort().map(d => ({
+          label: `${d}s`,
+          startYear: d,
+          endYear: d + 9
+        }));
+        setAvailableDecades(decades);
+      }
+      setLoading(false);
+    }
+    
+    fetchData();
+  }, []);
+
+  const handleStartExperience = (startYear: number, endYear: number) => {
+    const filteredYears = allYearsData.filter(y => y.year >= startYear && y.year <= endYear);
+    const newSlides: SlideState[] = [{ type: 'home' }];
+    
+    filteredYears.forEach((yearData, index) => {
+      newSlides.push({ type: 'year-intro', year: yearData.year, dataIndex: index, themeColor: yearData.themeColor });
+      newSlides.push({ 
+        type: 'songs', 
+        year: yearData.year, 
+        dataIndex: index, 
+        songs: yearData.songs,
+        themeColor: yearData.themeColor
+      });
+      newSlides.push({ 
+        type: 'summary', 
+        year: yearData.year, 
+        dataIndex: index, 
+        summary: yearData.summary,
+        themeColor: yearData.themeColor
+      });
     });
-    slides.push({ 
-      type: 'summary', 
-      year: yearData.year, 
-      dataIndex: index, 
-      summary: yearData.summary,
-      themeColor: yearData.themeColor
-    });
-  });
+    
+    setSlides(newSlides);
+    setDirection(1);
+    setCurrentIndex(1); // Jump straight to the first year intro of that decade
+  };
 
   const nextSlide = useCallback(() => {
     if (currentIndex < slides.length - 1) {
@@ -66,28 +152,40 @@ export function PresentationDeck() {
   }, [currentIndex]);
 
   const handleKeyDown = useCallback((e: KeyboardEvent) => {
-    if (e.key === 'ArrowRight' || e.key === 'Space' || e.key === 'Enter') {
-      nextSlide();
-    } else if (e.key === 'ArrowLeft') {
-      prevSlide();
+    // Only allow keyboard nav if slides have been loaded for a decade (slides.length > 1) or on home.
+    if (slides.length > 1) {
+      if (e.key === 'ArrowRight' || e.key === 'Space' || e.key === 'Enter') {
+        nextSlide();
+      } else if (e.key === 'ArrowLeft') {
+        prevSlide();
+      }
     }
-  }, [nextSlide, prevSlide]);
+  }, [nextSlide, prevSlide, slides.length]);
 
   useEffect(() => {
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [handleKeyDown]);
 
+  if (loading) {
+    return (
+      <div className="fixed inset-0 bg-theme-bg flex items-center justify-center text-theme-text font-sans">
+        <div className="flex flex-col items-center gap-4">
+          <div className="w-12 h-12 border-4 border-theme-border border-t-theme-accent rounded-full animate-spin"></div>
+          <p className="text-sm font-medium tracking-widest uppercase opacity-70">Veriler Yükleniyor...</p>
+        </div>
+      </div>
+    );
+  }
+
   const currentSlideData = slides[currentIndex];
 
-  // Helper for click zones
   const handleZoneClick = (e: React.MouseEvent<HTMLDivElement>) => {
-    // If clicked on right half, go next. If left half, go prev.
     const { clientX } = e;
     const { innerWidth } = window;
     
-    // Don't trigger if clicking within specific interactive elements if any (buttons)
     if ((e.target as HTMLElement).closest('button')) return;
+    if (slides.length === 1) return; // Ignore zone clicks if on Home slide without decade selected
 
     if (clientX > innerWidth / 2) {
       nextSlide();
@@ -98,12 +196,12 @@ export function PresentationDeck() {
 
   return (
     <div 
-      className="fixed inset-0 bg-theme-bg overflow-hidden select-none transition-colors duration-500"
+      className="fixed inset-0 bg-theme-bg overflow-hidden select-none transition-colors duration-500 font-sans"
       onClick={handleZoneClick}
     >
       {/* Theme Toggle */}
       <button 
-        className="absolute top-8 right-8 z-50 p-4 md:p-5 rounded-full border border-theme-border text-theme-text hover:bg-theme-surface hover:border-theme-border-hover transition-colors pointer-events-auto"
+        className={`absolute top-6 right-6 md:top-8 md:right-8 z-50 p-3 md:p-5 rounded-full border border-theme-border text-theme-text hover:bg-theme-surface hover:border-theme-border-hover transition-all duration-300 pointer-events-auto bg-theme-bg/50 backdrop-blur-sm md:bg-transparent ${isModalOpen ? 'opacity-0 pointer-events-none translate-y-[-10px]' : 'opacity-100'}`}
         onClick={(e) => {
           e.stopPropagation();
           setIsLight(prev => !prev);
@@ -112,42 +210,62 @@ export function PresentationDeck() {
         {isLight ? <Moon size={28} /> : <Sun size={28} />}
       </button>
 
-      {/* Navigation Footer */}
-      <footer className="absolute bottom-0 left-0 w-full p-8 md:p-12 md:pb-10 flex items-center justify-between z-50 pointer-events-none">
-        <div className="flex items-center gap-6">
-          <div className="w-12 h-[2px] bg-theme-accent"></div>
-          <span className="text-xs md:text-sm font-bold tracking-[0.3em] uppercase opacity-60 text-theme-text">Slide {String(currentIndex + 1).padStart(2, '0')} / {String(slides.length).padStart(2, '0')}</span>
+      {/* Timeline - Only show if a decade is selected and not on Home slide */}
+      {(slides.length > 1 && currentIndex !== 0) && (
+        <div className={`absolute top-8 md:top-12 left-1/2 -translate-x-1/2 flex items-center gap-1.5 md:gap-2 z-50 max-w-[50vw] flex-wrap justify-center transition-all duration-300 ${isModalOpen ? 'opacity-0 pointer-events-none translate-y-[-10px]' : 'opacity-100 pointer-events-auto'}`}>
+          {slides.map((slide, idx) => (
+            <button
+              key={idx}
+              onClick={(e) => { e.stopPropagation(); setCurrentIndex(idx); }}
+              className={`h-1.5 rounded-full transition-all duration-500 ${
+                idx === currentIndex 
+                  ? 'w-8 md:w-12 bg-theme-accent' 
+                  : 'w-2 md:w-3 bg-theme-border hover:bg-theme-accent/50'
+              }`}
+              aria-label={`Slayt ${idx + 1}'e git`}
+            />
+          ))}
         </div>
-        
-        <nav className="flex gap-6 md:gap-16 pointer-events-auto items-end">
-          <button 
-            onClick={(e) => { e.stopPropagation(); prevSlide(); }} 
-            className="group flex flex-col items-center disabled:opacity-30 text-theme-text" 
-            disabled={currentIndex === 0}
-          >
-            <div className="text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-theme-faint mb-3 group-hover:text-theme-text transition-colors hidden md:block">Previous</div>
-            <div className="w-12 h-12 md:w-16 md:h-16 border border-theme-border rounded-full flex items-center justify-center group-hover:border-theme-border-hover transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M15 19l-7-7 7-7"/></svg>
-            </div>
-          </button>
+      )}
+
+      {/* Navigation Footer - Only show if a decade is selected and not on Home slide */}
+      {(slides.length > 1 && currentIndex !== 0) && (
+        <footer className={`absolute bottom-0 left-0 w-full p-6 pb-8 md:p-12 md:pb-10 flex items-center justify-between z-50 transition-all duration-300 ${isModalOpen ? 'opacity-0 pointer-events-none translate-y-[10px]' : 'opacity-100 pointer-events-none'}`}>
+          <div className="flex items-center gap-4 md:gap-6">
+            <div className="w-8 md:w-12 h-[2px] bg-theme-accent"></div>
+            <span className="text-[10px] md:text-sm font-bold tracking-[0.2em] md:tracking-[0.3em] uppercase opacity-60 text-theme-text">Slayt {String(currentIndex + 1).padStart(2, '0')} / {String(slides.length).padStart(2, '0')}</span>
+          </div>
           
-          <button 
-            onClick={(e) => { e.stopPropagation(); nextSlide(); }} 
-            className="group flex flex-col items-center disabled:opacity-30 text-theme-text" 
-            disabled={currentIndex === slides.length - 1}
-          >
-            <div className="text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-theme-accent mb-3 group-hover:text-theme-text transition-colors hidden md:block">Next</div>
-            <div className="w-12 h-12 md:w-16 md:h-16 border border-theme-accent rounded-full flex items-center justify-center bg-theme-accent/10 group-hover:bg-theme-accent/30 transition-colors">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M9 5l7 7-7 7"/></svg>
-            </div>
-          </button>
-        </nav>
-      </footer>
+          <nav className="flex gap-3 md:gap-16 pointer-events-auto items-end">
+            <button 
+              onClick={(e) => { e.stopPropagation(); prevSlide(); }} 
+              className="group flex flex-col items-center disabled:opacity-30 text-theme-text" 
+              disabled={currentIndex === 0}
+            >
+              <div className="text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-theme-faint mb-3 group-hover:text-theme-text transition-colors hidden md:block">ÖNCEKİ</div>
+              <div className="w-10 h-10 md:w-16 md:h-16 border border-theme-border rounded-full flex items-center justify-center group-hover:border-theme-border-hover transition-colors bg-theme-bg/50 backdrop-blur-sm md:bg-transparent">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="md:w-6 md:h-6"><path d="M15 19l-7-7 7-7"/></svg>
+              </div>
+            </button>
+            
+            <button 
+              onClick={(e) => { e.stopPropagation(); nextSlide(); }} 
+              className="group flex flex-col items-center disabled:opacity-30 text-theme-text" 
+              disabled={currentIndex === slides.length - 1}
+            >
+              <div className="text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-theme-accent mb-3 group-hover:text-theme-text transition-colors hidden md:block">SONRAKİ</div>
+              <div className="w-10 h-10 md:w-16 md:h-16 border border-theme-accent rounded-full flex items-center justify-center bg-theme-accent/20 md:bg-theme-accent/10 group-hover:bg-theme-accent/30 transition-colors backdrop-blur-sm">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="md:w-6 md:h-6"><path d="M9 5l7 7-7 7"/></svg>
+              </div>
+            </button>
+          </nav>
+        </footer>
+      )}
 
       <AnimatePresence initial={false} custom={direction}>
         {currentSlideData.type === 'home' && (
           <SlideWrapper key="home" direction={direction}>
-            <HomeSlide onStart={() => nextSlide()} />
+            <HomeSlide onStart={handleStartExperience} availableDecades={availableDecades} />
           </SlideWrapper>
         )}
         
@@ -155,7 +273,7 @@ export function PresentationDeck() {
           <SlideWrapper 
             key={`intro-${currentSlideData.year}`} 
             direction={direction}
-            themeColor={jpop90sData[currentSlideData.dataIndex].themeColor}
+            themeColor={currentSlideData.themeColor}
           >
             <YearIntroSlide year={currentSlideData.year} />
           </SlideWrapper>
@@ -171,6 +289,7 @@ export function PresentationDeck() {
               year={currentSlideData.year} 
               songs={currentSlideData.songs} 
               themeColor={currentSlideData.themeColor} 
+              isLiveEditMode={isLiveEditMode}
             />
           </SlideWrapper>
         )}
@@ -184,12 +303,11 @@ export function PresentationDeck() {
             <SummarySlide 
               year={currentSlideData.year} 
               summary={currentSlideData.summary} 
+              isLiveEditMode={isLiveEditMode}
             />
           </SlideWrapper>
         )}
       </AnimatePresence>
-      
-
     </div>
   );
 }

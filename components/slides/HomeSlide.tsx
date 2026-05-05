@@ -1,19 +1,28 @@
 'use client';
 
-import { motion } from 'motion/react';
+import { useState } from 'react';
+import { motion, AnimatePresence } from 'motion/react';
 
-interface HomeSlideProps {
-  onStart: () => void;
+export interface DecadeOption {
+  label: string;
+  startYear: number;
+  endYear: number;
 }
 
-export function HomeSlide({ onStart }: HomeSlideProps) {
+interface HomeSlideProps {
+  onStart: (startYear: number, endYear: number) => void;
+  availableDecades: DecadeOption[];
+}
+
+export function HomeSlide({ onStart, availableDecades }: HomeSlideProps) {
+  const [showDecades, setShowDecades] = useState(false);
+
   return (
-    <div className="relative w-full h-full flex flex-col justify-center p-12 text-theme-text cursor-pointer select-none z-10" onClick={onStart}>
+    <div className="relative w-full h-full flex flex-col justify-center p-6 md:p-12 text-theme-text z-10">
       
       {/* Decorative vertical Japanese text */}
-      <div className="absolute top-0 right-12 h-full flex flex-col justify-center gap-8 opacity-20 pointer-events-none">
-        <span className="text-4xl lg:text-5xl xl:text-6xl writing-vertical-rl tracking-[0.5em] font-serif">九十年代</span>
-        <span className="text-4xl lg:text-5xl xl:text-6xl writing-vertical-rl tracking-[0.5em] font-serif">日本音楽</span>
+      <div className="absolute top-0 right-8 md:right-24 h-full flex flex-col justify-center opacity-10 pointer-events-none">
+        <span className="text-6xl md:text-[8rem] writing-vertical-rl tracking-[0.3em] font-serif">日本音楽</span>
       </div>
 
       <div className="max-w-5xl z-10 flex flex-col items-start text-left">
@@ -23,13 +32,13 @@ export function HomeSlide({ onStart }: HomeSlideProps) {
            transition={{ duration: 1, ease: "easeOut" }}
         >
           <h2 className="text-sm md:text-lg uppercase tracking-[0.4em] text-theme-accent-sec font-bold mb-4">
-            Volume 00
+            {showDecades ? 'BİR DÖNEM SEÇİN' : 'Bölüm 00'}
           </h2>
-          <h1 className="text-7xl md:text-[8rem] lg:text-[10rem] font-serif font-black italic leading-none tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-theme-text to-theme-faint mb-8">
-            J-Pop 90s<br/>Wrap
+          <h1 className="text-5xl sm:text-7xl md:text-[8rem] lg:text-[10rem] font-serif font-black italic leading-none tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-theme-text to-theme-faint mb-6 md:mb-8 pr-4 md:pr-8">
+            J-Pop Zaman<br/>Makinesi
           </h1>
           <p className="text-lg md:text-2xl leading-relaxed opacity-60 max-w-3xl font-light">
-            Journey through the defining decade of Japanese pop culture, music, and television.
+            Japon pop kültürünü, müziğini ve televizyon tarihini tanımlayan dönemlerde bir yolculuğa çıkın.
           </p>
         </motion.div>
 
@@ -37,16 +46,45 @@ export function HomeSlide({ onStart }: HomeSlideProps) {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
-          className="pt-12 md:pt-16"
+          className="pt-12 md:pt-16 w-full max-w-2xl"
         >
-          <button 
-            className="group relative flex items-center gap-4 md:gap-6 py-4 md:py-6 px-8 md:px-10 border border-theme-border rounded-full hover:border-theme-accent hover:bg-theme-surface transition-all text-theme-text"
-          >
-            <span className="uppercase text-xs md:text-sm tracking-[0.2em] font-bold opacity-80 group-hover:opacity-100 group-hover:text-theme-accent transition-colors">Start the Experience</span>
-            <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-theme-surface flex items-center justify-center group-hover:bg-theme-accent transition-colors">
-              <span className="block transform group-hover:translate-x-0.5 transition-transform text-theme-text group-hover:text-white md:text-lg">→</span>
-            </div>
-          </button>
+          <AnimatePresence mode="wait">
+            {!showDecades ? (
+              <motion.button 
+                key="start-btn"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -20 }}
+                onClick={() => setShowDecades(true)}
+                className="group relative flex items-center gap-4 md:gap-6 py-4 md:py-6 px-8 md:px-10 border border-theme-border rounded-full hover:border-theme-accent hover:bg-theme-surface transition-all text-theme-text cursor-pointer"
+              >
+                <span className="uppercase text-xs md:text-sm tracking-[0.2em] font-bold opacity-80 group-hover:opacity-100 group-hover:text-theme-accent transition-colors">Deneyimi Başlat</span>
+                <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-theme-surface flex items-center justify-center group-hover:bg-theme-accent transition-colors">
+                  <span className="block transform group-hover:translate-x-0.5 transition-transform text-theme-text group-hover:text-white md:text-lg">→</span>
+                </div>
+              </motion.button>
+            ) : (
+              <motion.div 
+                key="decades-list"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="flex flex-col sm:flex-row flex-wrap gap-4"
+              >
+                {availableDecades.map((decade) => (
+                  <button
+                    key={decade.label}
+                    onClick={() => onStart(decade.startYear, decade.endYear)}
+                    className="group relative flex items-center justify-between gap-4 py-4 px-6 md:px-8 border border-theme-border rounded-full hover:border-theme-accent hover:bg-theme-surface transition-all text-theme-text cursor-pointer w-full sm:w-auto min-w-[200px]"
+                  >
+                    <span className="uppercase text-sm tracking-[0.2em] font-bold opacity-80 group-hover:opacity-100 group-hover:text-theme-accent transition-colors">{decade.label}</span>
+                    <div className="w-8 h-8 rounded-full bg-theme-surface flex items-center justify-center group-hover:bg-theme-accent transition-colors">
+                      <span className="block transform group-hover:translate-x-0.5 transition-transform text-theme-text group-hover:text-white">→</span>
+                    </div>
+                  </button>
+                ))}
+              </motion.div>
+            )}
+          </AnimatePresence>
         </motion.div>
       </div>
     </div>
