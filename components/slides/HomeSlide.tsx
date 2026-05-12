@@ -10,12 +10,13 @@ export interface DecadeOption {
 }
 
 interface HomeSlideProps {
-  onStart: (startYear: number, endYear: number) => void;
+  onStart: (startYear: number, endYear: number, viewMode: 'report' | 'timeline') => void;
   availableDecades: DecadeOption[];
 }
 
 export function HomeSlide({ onStart, availableDecades }: HomeSlideProps) {
   const [showDecades, setShowDecades] = useState(false);
+  const [selectedDecade, setSelectedDecade] = useState<DecadeOption | null>(null);
 
   return (
     <div className="relative w-full h-full flex flex-col justify-center p-6 md:p-12 text-theme-text z-10">
@@ -32,7 +33,7 @@ export function HomeSlide({ onStart, availableDecades }: HomeSlideProps) {
            transition={{ duration: 1, ease: "easeOut" }}
         >
           <h2 className="text-sm md:text-lg uppercase tracking-[0.4em] text-theme-accent-sec font-bold mb-4">
-            {showDecades ? 'BİR DÖNEM SEÇİN' : 'Bölüm 00'}
+            {!showDecades ? 'Bölüm 00' : selectedDecade ? 'MOD SEÇİN' : 'BİR DÖNEM SEÇİN'}
           </h2>
           <h1 className="text-5xl sm:text-7xl md:text-[8rem] lg:text-[10rem] font-serif font-black italic leading-none tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-theme-text to-theme-faint mb-6 md:mb-8 pr-4 md:pr-8">
             J-Pop Zaman<br/>Makinesi
@@ -63,17 +64,18 @@ export function HomeSlide({ onStart, availableDecades }: HomeSlideProps) {
                   <span className="block transform group-hover:translate-x-0.5 transition-transform text-theme-text group-hover:text-white md:text-lg">→</span>
                 </div>
               </motion.button>
-            ) : (
+            ) : !selectedDecade ? (
               <motion.div 
                 key="decades-list"
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -20 }}
                 className="flex flex-col sm:flex-row flex-wrap gap-4"
               >
                 {availableDecades.map((decade) => (
                   <button
                     key={decade.label}
-                    onClick={() => onStart(decade.startYear, decade.endYear)}
+                    onClick={() => setSelectedDecade(decade)}
                     className="group relative flex items-center justify-between gap-4 py-4 px-6 md:px-8 border border-theme-border rounded-full hover:border-theme-accent hover:bg-theme-surface transition-all text-theme-text cursor-pointer w-full sm:w-auto min-w-[200px]"
                   >
                     <span className="uppercase text-sm tracking-[0.2em] font-bold opacity-80 group-hover:opacity-100 group-hover:text-theme-accent transition-colors">{decade.label}</span>
@@ -82,6 +84,35 @@ export function HomeSlide({ onStart, availableDecades }: HomeSlideProps) {
                     </div>
                   </button>
                 ))}
+              </motion.div>
+            ) : (
+              <motion.div 
+                key="mode-selection"
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="flex flex-col sm:flex-row flex-wrap gap-4"
+              >
+                <button
+                  onClick={() => onStart(selectedDecade.startYear, selectedDecade.endYear, 'report')}
+                  className="group relative flex items-center justify-between gap-4 py-4 px-6 md:px-8 border border-theme-accent rounded-full bg-theme-accent/10 hover:bg-theme-accent hover:text-white transition-all text-theme-text cursor-pointer w-full sm:w-auto min-w-[250px]"
+                >
+                  <span className="uppercase text-sm tracking-[0.2em] font-bold">Genel Raporu Oku</span>
+                </button>
+                <button
+                  onClick={() => onStart(selectedDecade.startYear, selectedDecade.endYear, 'timeline')}
+                  className="group relative flex items-center justify-between gap-4 py-4 px-6 md:px-8 border border-theme-border rounded-full hover:border-theme-accent hover:bg-theme-surface transition-all text-theme-text cursor-pointer w-full sm:w-auto min-w-[250px]"
+                >
+                  <span className="uppercase text-sm tracking-[0.2em] font-bold opacity-80 group-hover:opacity-100 group-hover:text-theme-accent transition-colors">Detaylı İncele (Şarkılar)</span>
+                  <div className="w-8 h-8 rounded-full bg-theme-surface flex items-center justify-center group-hover:bg-theme-accent transition-colors">
+                    <span className="block transform group-hover:translate-x-0.5 transition-transform text-theme-text group-hover:text-white">→</span>
+                  </div>
+                </button>
+                <button
+                  onClick={() => setSelectedDecade(null)}
+                  className="py-4 px-6 text-sm uppercase tracking-widest text-theme-faint hover:text-theme-text transition-colors mt-2 sm:mt-0"
+                >
+                  Geri
+                </button>
               </motion.div>
             )}
           </AnimatePresence>

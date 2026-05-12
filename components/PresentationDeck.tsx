@@ -8,14 +8,16 @@ import { HomeSlide, DecadeOption } from './slides/HomeSlide';
 import { YearIntroSlide } from './slides/YearIntroSlide';
 import { SongsSlide } from './slides/SongsSlide';
 import { SummarySlide } from './slides/SummarySlide';
-import { Song, YearWrap, getThemeColorForYear } from '@/lib/data';
+import { ReportSlide } from './slides/ReportSlide';
+import { Song, YearWrap, DecadeReport, getThemeColorForYear } from '@/lib/data';
 import { supabase } from '@/lib/supabase';
 
 type SlideState = 
   | { type: 'home'; themeColor?: string }
   | { type: 'year-intro'; year: number; dataIndex: number; themeColor: string }
   | { type: 'songs'; year: number; dataIndex: number; songs: Song[]; themeColor: string }
-  | { type: 'summary'; year: number; dataIndex: number; summary: string; themeColor: string };
+  | { type: 'summary'; year: number; dataIndex: number; summary: string; themeColor: string }
+  | { type: 'report'; report: DecadeReport; themeColor: string };
 
 export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: boolean }) {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -25,6 +27,7 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
   
   const [slides, setSlides] = useState<SlideState[]>([{ type: 'home' }]);
   const [allYearsData, setAllYearsData] = useState<YearWrap[]>([]);
+  const [allReportsData, setAllReportsData] = useState<DecadeReport[]>([]);
   const [availableDecades, setAvailableDecades] = useState<DecadeOption[]>([]);
   const [loading, setLoading] = useState(true);
 
@@ -56,6 +59,10 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
         .from('yearly_summaries')
         .select('*')
         .order('year', { ascending: true });
+
+      const { data: reportsData } = await supabase
+        .from('decade_reports')
+        .select('*');
 
       if (songsData && !songsError) {
         const yearsMap = new Map<number, YearWrap>();
@@ -103,6 +110,10 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
           endYear: d + 9
         }));
         setAvailableDecades(decades);
+
+        if (reportsData) {
+          setAllReportsData(reportsData as DecadeReport[]);
+        }
       }
       setLoading(false);
     }
@@ -110,31 +121,40 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
     fetchData();
   }, []);
 
-  const handleStartExperience = (startYear: number, endYear: number) => {
-    const filteredYears = allYearsData.filter(y => y.year >= startYear && y.year <= endYear);
+  const handleStartExperience = (startYear: number, endYear: number, viewMode: 'report' | 'timeline' = 'timeline') => {
     const newSlides: SlideState[] = [{ type: 'home' }];
     
-    filteredYears.forEach((yearData, index) => {
-      newSlides.push({ type: 'year-intro', year: yearData.year, dataIndex: index, themeColor: yearData.themeColor });
+    if (viewMode === 'report') {
+      const report = allReportsData.find(r => r.decade_start === startYear) || null;
       newSlides.push({ 
-        type: 'songs', 
-        year: yearData.year, 
-        dataIndex: index, 
-        songs: yearData.songs,
-        themeColor: yearData.themeColor
+        type: 'report', 
+        report: report!, 
+        themeColor: getThemeColorForYear(startYear) 
       });
-      newSlides.push({ 
-        type: 'summary', 
-        year: yearData.year, 
-        dataIndex: index, 
-        summary: yearData.summary,
-        themeColor: yearData.themeColor
+    } else {
+      const filteredYears = allYearsData.filter(y => y.year >= startYear && y.year <= endYear);
+      filteredYears.forEach((yearData, index) => {
+        newSlides.push({ type: 'year-intro', year: yearData.year, dataIndex: index, themeColor: yearData.themeColor });
+        newSlides.push({ 
+          type: 'songs', 
+          year: yearData.year, 
+          dataIndex: index, 
+          songs: yearData.songs,
+          themeColor: yearData.themeColor
+        });
+        newSlides.push({ 
+          type: 'summary', 
+          year: yearData.year, 
+          dataIndex: index, 
+          summary: yearData.summary,
+          themeColor: yearData.themeColor
+        });
       });
-    });
+    }
     
     setSlides(newSlides);
     setDirection(1);
-    setCurrentIndex(1); // Jump straight to the first year intro of that decade
+    setCurrentIndex(1); // Jump straight to the first slide of that decade
   };
 
   const nextSlide = useCallback(() => {
@@ -304,6 +324,24 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
               year={currentSlideData.year} 
               summary={currentSlideData.summary} 
               isLiveEditMode={isLiveEditMode}
+            />
+          </SlideWrapper>
+        )}
+
+        {currentSlideData.type === 'report' && (
+          <SlideWrapper 
+            key={`report-${currentSlideData.report.decade_start}`} 
+            direction={direction}
+            themeColor={currentSlideData.themeColor}
+          >
+            <ReportSlide 
+              report={currentSlideData.report}
+              yearColorClass={currentSlideData.themeColor}
+              onNavigateToTimeline={() => handleStartExperience(currentSlideData.report.decade_start, currentSlideData.report.decade_start + 9, 'timeline')}
+              onBackToHome={() => {
+                setSlides([{ type: 'home' }]);
+                setCurrentIndex(0);
+              }}
             />
           </SlideWrapper>
         )}

@@ -98,3 +98,32 @@ CREATE POLICY "Adminler özet silebilir" ON public.yearly_summaries
     FOR DELETE USING (
         EXISTS (SELECT 1 FROM public.profiles WHERE id = auth.uid() AND is_admin = true)
     );
+
+-- 4. Decade Reports Tablosu
+CREATE TABLE public.decade_reports (
+    id UUID DEFAULT uuid_generate_v4() PRIMARY KEY,
+    decade_start INTEGER NOT NULL,
+    title TEXT,
+    content_md TEXT NOT NULL,
+    created_at TIMESTAMP WITH TIME ZONE DEFAULT timezone('utc'::text, now()) NOT NULL
+);
+
+ALTER TABLE public.decade_reports ENABLE ROW LEVEL SECURITY;
+
+CREATE POLICY "Herkes raporları görebilir" ON public.decade_reports
+    FOR SELECT USING (true);
+
+CREATE POLICY "Adminler rapor ekleyebilir" ON public.decade_reports
+    FOR INSERT WITH CHECK (
+        EXISTS (SELECT 1 FROM public.profiles WHERE id = auth.uid() AND is_admin = true)
+    );
+
+CREATE POLICY "Adminler rapor güncelleyebilir" ON public.decade_reports
+    FOR UPDATE USING (
+        EXISTS (SELECT 1 FROM public.profiles WHERE id = auth.uid() AND is_admin = true)
+    );
+
+CREATE POLICY "Adminler rapor silebilir" ON public.decade_reports
+    FOR DELETE USING (
+        EXISTS (SELECT 1 FROM public.profiles WHERE id = auth.uid() AND is_admin = true)
+    );

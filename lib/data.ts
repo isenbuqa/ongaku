@@ -23,6 +23,14 @@ export interface YearWrap {
   themeColor: string;
 }
 
+export interface DecadeReport {
+  id: string;
+  decade_start: number;
+  title: string;
+  content_md: string;
+}
+
+
 // Yıllara göre değişen arka plan renk temaları (Frontend tarafında tutulur)
 export const yearThemeColors: Record<number, string> = {
   1990: "from-pink-500 to-rose-500",
