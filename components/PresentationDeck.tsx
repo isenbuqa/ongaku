@@ -12,12 +12,65 @@ import { ReportSlide } from './slides/ReportSlide';
 import { Song, YearWrap, DecadeReport, getThemeColorForYear } from '@/lib/data';
 import { supabase } from '@/lib/supabase';
 
+type ReportSectionType = 'cover' | 'chapter' | 'section';
+
+interface ReportSectionSlide {
+  type: 'report-page';
+  sectionType: ReportSectionType;
+  sectionLabel?: string;
+  sectionTitle: string;
+  bodyLines: string[];
+  sectionIndex: number;
+  totalSections: number;
+  decadeStart: number;
+  themeColor: string;
+  reportTitle: string;
+}
+
 type SlideState = 
   | { type: 'home'; themeColor?: string }
   | { type: 'year-intro'; year: number; dataIndex: number; themeColor: string }
   | { type: 'songs'; year: number; dataIndex: number; songs: Song[]; themeColor: string }
   | { type: 'summary'; year: number; dataIndex: number; summary: string; themeColor: string }
-  | { type: 'report'; report: DecadeReport; themeColor: string };
+  | ReportSectionSlide;
+
+// ── Parse markdown into sections, each heading = one slide ──────────────────
+function parseMdSections(md: string): { type: ReportSectionType; label?: string; title: string; lines: string[] }[] {
+  const rawLines = md.split('\n');
+  const sections: { type: ReportSectionType; label?: string; title: string; lines: string[] }[] = [];
+  let current: { type: ReportSectionType; label?: string; title: string; lines: string[] } | null = null;
+
+  const flush = () => {
+    if (current) {
+      while (current.lines.length && !current.lines[current.lines.length - 1].trim()) current.lines.pop();
+      sections.push(current);
+      current = null;
+    }
+  };
+
+  for (const rawLine of rawLines) {
+    const line = rawLine;
+    const h2 = line.match(/^## (.+)/);
+    const h3 = line.match(/^### (.+)/);
+
+    if (h2) {
+      flush();
+      const t = h2[1].trim();
+      const m = t.match(/^(\d+\.?)\s*(.*)/);
+      current = { type: 'chapter', label: m?.[1], title: m ? m[2].trim() : t, lines: [] };
+    } else if (h3) {
+      flush();
+      const t = h3[1].trim();
+      const m = t.match(/^(\d+\.\d+\.?)\s*(.*)/);
+      current = { type: 'section', label: m?.[1], title: m ? m[2].trim() : t, lines: [] };
+    } else {
+      if (!current) current = { type: 'cover', title: '', lines: [] };
+      current.lines.push(line);
+    }
+  }
+  flush();
+  return sections;
+}
 
 export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: boolean }) {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -126,11 +179,23 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
     
     if (viewMode === 'report') {
       const report = allReportsData.find(r => r.decade_start === startYear) || null;
-      newSlides.push({ 
-        type: 'report', 
-        report: report!, 
-        themeColor: getThemeColorForYear(startYear) 
-      });
+      if (report) {
+        const sections = parseMdSections(report.content_md);
+        sections.forEach((sec, idx) => {
+          newSlides.push({
+            type: 'report-page',
+            sectionType: sec.type,
+            sectionLabel: sec.label,
+            sectionTitle: sec.title,
+            bodyLines: sec.lines,
+            sectionIndex: idx,
+            totalSections: sections.length,
+            decadeStart: startYear,
+            themeColor: getThemeColorForYear(startYear),
+            reportTitle: report.title || 'Genel Rapor',
+          });
+        });
+      }
     } else {
       const filteredYears = allYearsData.filter(y => y.year >= startYear && y.year <= endYear);
       filteredYears.forEach((yearData, index) => {
@@ -328,20 +393,23 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
           </SlideWrapper>
         )}
 
-        {currentSlideData.type === 'report' && (
-          <SlideWrapper 
-            key={`report-${currentSlideData.report.decade_start}`} 
+        {currentSlideData.type === 'report-page' && (
+          <SlideWrapper
+            key={`rp-${currentSlideData.decadeStart}-${currentSlideData.sectionIndex}`}
             direction={direction}
             themeColor={currentSlideData.themeColor}
           >
-            <ReportSlide 
-              report={currentSlideData.report}
-              yearColorClass={currentSlideData.themeColor}
-              onNavigateToTimeline={() => handleStartExperience(currentSlideData.report.decade_start, currentSlideData.report.decade_start + 9, 'timeline')}
-              onBackToHome={() => {
-                setSlides([{ type: 'home' }]);
-                setCurrentIndex(0);
-              }}
+            <ReportSlide
+              sectionType={currentSlideData.sectionType}
+              sectionLabel={currentSlideData.sectionLabel}
+              sectionTitle={currentSlideData.sectionTitle}
+              bodyLines={currentSlideData.bodyLines}
+              sectionIndex={currentSlideData.sectionIndex}
+              totalSections={currentSlideData.totalSections}
+              reportTitle={currentSlideData.reportTitle}
+              isLastSection={currentSlideData.sectionIndex === currentSlideData.totalSections - 1}
+              onNavigateToTimeline={() => handleStartExperience(currentSlideData.decadeStart, currentSlideData.decadeStart + 9, 'timeline')}
+              onBackToHome={() => { setSlides([{ type: 'home' }]); setCurrentIndex(0); }}
             />
           </SlideWrapper>
         )}

@@ -1,132 +1,225 @@
 'use client';
 
-import { motion } from 'motion/react';
-import { DecadeReport } from '@/lib/data';
-import { ChevronLeft, ListMusic } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { ListMusic } from 'lucide-react';
+
+type ReportSectionType = 'cover' | 'chapter' | 'section';
 
 interface ReportSlideProps {
-  report: DecadeReport | null;
+  sectionType: ReportSectionType;
+  sectionLabel?: string;
+  sectionTitle: string;
+  bodyLines: string[];
+  sectionIndex: number;
+  totalSections: number;
+  reportTitle: string;
+  isLastSection: boolean;
   onNavigateToTimeline: () => void;
   onBackToHome: () => void;
-  yearColorClass: string;
 }
 
-// Very basic markdown parser for our specific report format
-function parseBasicMarkdown(md: string) {
-  if (!md) return { __html: '' };
-
-  let html = md
-    // Headers
-    .replace(/^### (.*$)/gim, '<h3 class="text-2xl font-bold mt-8 mb-4 text-theme-text">$1</h3>')
-    .replace(/^## (.*$)/gim, '<h2 class="text-3xl font-bold mt-12 mb-6 text-theme-accent border-b border-theme-border pb-2">$1</h2>')
-    .replace(/^# (.*$)/gim, '<h1 class="text-4xl md:text-5xl font-extrabold mb-8 text-theme-text">$1</h1>')
-    
-    // Bold
-    .replace(/\*\*(.*?)\*\*/gim, '<strong>$1</strong>')
-    
-    // Italic (optional if we have them)
-    .replace(/\*(.*?)\*/gim, '<em>$1</em>')
-
-    // Lists (simple approach, wrapping items)
-    .replace(/^\s*\*(.*$)/gim, '<li class="ml-6 list-disc mb-2 leading-relaxed text-theme-muted">$1</li>')
-    .replace(/^\s*-(.*$)/gim, '<li class="ml-6 list-disc mb-2 leading-relaxed text-theme-muted">$1</li>')
-
-    // Paragraphs
-    // Split by double newline to handle paragraphs
-    .split('\n\n')
-    .map(block => {
-      if (block.startsWith('<h') || block.startsWith('<li')) return block;
-      if (block.includes('<li')) {
-         // It's a list block, wrap in ul
-         return `<ul class="mb-6">${block}</ul>`;
-      }
-      if (block.trim() === '---') return '<hr class="my-10 border-theme-border" />';
-      return `<p class="mb-6 leading-relaxed text-lg md:text-xl text-theme-text font-light">${block}</p>`;
-    })
-    .join('\n');
-
-  // Clean up stray ul wrappers
-  html = html.replace(/<\/li>\n<li/g, '</li><li');
-
-  return { __html: html };
+function plain(s: string) {
+  return s
+    .replace(/\*\*(.*?)\*\*/g, '$1')
+    .replace(/\*(.*?)\*/g, '$1')
+    .replace(/^[\*\-•]\s*/, '');
 }
 
-export function ReportSlide({ report, onNavigateToTimeline, onBackToHome, yearColorClass }: ReportSlideProps) {
-  const [mounted, setMounted] = useState(false);
-  
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+function isBullet(s: string) {
+  return /^\s*[\*\-•]/.test(s);
+}
 
-  if (!mounted) return null;
+function isNumbered(s: string) {
+  return /^\s*\d+\.\s/.test(s);
+}
+
+const PALETTES = [
+  { orb: '#a855f7', accent: '#c084fc', dim: 'rgba(168,85,247,0.08)' },
+  { orb: '#0ea5e9', accent: '#38bdf8', dim: 'rgba(14,165,233,0.08)' },
+  { orb: '#f97316', accent: '#fb923c', dim: 'rgba(249,115,22,0.08)' },
+  { orb: '#10b981', accent: '#34d399', dim: 'rgba(16,185,129,0.08)' },
+  { orb: '#ec4899', accent: '#f472b6', dim: 'rgba(236,72,153,0.08)' },
+  { orb: '#84cc16', accent: '#a3e635', dim: 'rgba(132,204,22,0.08)' },
+  { orb: '#6366f1', accent: '#818cf8', dim: 'rgba(99,102,241,0.08)' },
+  { orb: '#f59e0b', accent: '#fbbf24', dim: 'rgba(245,158,11,0.08)' },
+];
+
+// ── Cover ──────────────────────────────────────────────────────────────────
+function CoverLayout({ lines, pal }: { lines: string[]; pal: typeof PALETTES[0] }) {
+  const items = lines.map(l => l.trim()).filter(Boolean).map(plain);
+  const [uni, dept, ...rest] = items;
 
   return (
-    <div className="absolute inset-0 z-10 bg-theme-bg overflow-y-auto">
-      {/* Background Gradient */}
-      <div className={`fixed inset-0 opacity-10 bg-gradient-to-br ${yearColorClass} pointer-events-none`} />
-
-      {/* Header / Nav */}
-      <nav className="sticky top-0 z-50 bg-theme-bg/80 backdrop-blur-md border-b border-theme-border">
-        <div className="max-w-4xl mx-auto px-6 h-20 flex items-center justify-between">
-          <button 
-            onClick={onBackToHome}
-            className="flex items-center gap-2 text-theme-faint hover:text-theme-accent transition-colors font-mono tracking-widest text-sm uppercase group"
-          >
-            <ChevronLeft className="w-5 h-5 group-hover:-translate-x-1 transition-transform" />
-            Ana Ekran
-          </button>
-
-          <button 
-            onClick={onNavigateToTimeline}
-            className="flex items-center gap-2 text-theme-text hover:text-theme-accent transition-colors font-mono tracking-widest text-sm uppercase group"
-          >
-            Şarkılara Geç
-            <ListMusic className="w-5 h-5 group-hover:scale-110 transition-transform" />
-          </button>
-        </div>
-      </nav>
-
-      {/* Report Content */}
-      <motion.article 
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-        className="max-w-3xl mx-auto px-6 py-12 md:py-20"
+    <div className="flex flex-col items-center justify-center h-full px-6 md:px-16 text-center gap-4 md:gap-6">
+      <div
+        className="rounded-full flex items-center justify-center border-2 mb-2"
+        style={{ borderColor: pal.accent, width: 72, height: 72 }}
       >
-        {report ? (
-          <div 
-            className="prose prose-invert prose-lg max-w-none"
-            dangerouslySetInnerHTML={parseBasicMarkdown(report.content_md)}
-          />
-        ) : (
-          <div className="flex flex-col items-center justify-center h-[50vh] text-theme-muted">
-            <div className="w-10 h-10 border-4 border-theme-border border-t-theme-accent rounded-full animate-spin mb-4" />
-            <p className="font-mono tracking-widest uppercase">Rapor Yükleniyor...</p>
+        <span className="font-serif italic text-2xl" style={{ color: pal.accent }}>♪</span>
+      </div>
+
+      {uni && (
+        <p className="font-bold text-theme-text text-2xl md:text-4xl tracking-tight">{uni}</p>
+      )}
+      {dept && (
+        <p className="font-serif italic text-xl md:text-3xl" style={{ color: pal.accent }}>{dept}</p>
+      )}
+
+      <div className="h-px w-16 my-1" style={{ backgroundColor: pal.accent }} />
+
+      {rest.map((line, i) => (
+        <p key={i} className="text-base md:text-xl text-theme-text/60">{line}</p>
+      ))}
+    </div>
+  );
+}
+
+// ── Chapter (## heading) ────────────────────────────────────────────────────
+function ChapterLayout({
+  label, title, bodyLines, pal, sectionIndex,
+}: { label?: string; title: string; bodyLines: string[]; pal: typeof PALETTES[0]; sectionIndex: number }) {
+  const meaningful = bodyLines.map(l => l.trim()).filter(Boolean);
+
+  return (
+    <div className="relative flex flex-col items-center justify-center h-full px-8 md:px-16 lg:px-24 text-center">
+      {/* Ghost number — pure background decoration */}
+      <div
+        className="absolute inset-0 flex items-center justify-center font-black select-none pointer-events-none"
+        style={{ fontSize: 'clamp(14rem, 35vw, 26rem)', color: pal.dim, lineHeight: 1, zIndex: 0 }}
+      >
+        {label ?? String(sectionIndex).padStart(2, '0')}
+      </div>
+
+      <div className="relative z-10 flex flex-col items-center">
+        <h2
+          className="font-serif font-black italic text-theme-text max-w-3xl leading-tight"
+          style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)' }}
+        >
+          {title}
+        </h2>
+
+        <div
+          className="h-1.5 rounded-full mt-6 md:mt-10 mb-6"
+          style={{ width: 'clamp(4rem, 10vw, 10rem)', backgroundColor: pal.accent }}
+        />
+
+        {meaningful.length > 0 && (
+          <div className="max-w-2xl space-y-3 text-center">
+            {meaningful.map((line, i) => (
+              <p key={i} className="text-xl md:text-2xl text-theme-text/70 font-light leading-relaxed">
+                {plain(line)}
+              </p>
+            ))}
           </div>
         )}
-        
-        {report && (
-          <motion.div 
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.5 }}
-            className="mt-20 pt-10 border-t border-theme-border flex justify-center"
-          >
-            <button 
-              onClick={onNavigateToTimeline}
-              className="group relative flex items-center gap-4 py-4 px-10 border border-theme-border rounded-full hover:border-theme-accent hover:bg-theme-surface transition-all text-theme-text text-lg cursor-pointer"
+      </div>
+    </div>
+  );
+}
+
+// ── Section (### heading) ───────────────────────────────────────────────────
+function SectionLayout({
+  label, title, bodyLines, pal,
+}: { label?: string; title: string; bodyLines: string[]; pal: typeof PALETTES[0] }) {
+  const items = bodyLines
+    .map(l => l.trim())
+    .filter(Boolean)
+    .map(l => ({ bullet: isBullet(l) || isNumbered(l), text: plain(l.replace(/^\d+\.\s/, '')) }));
+
+  return (
+    <div className="flex flex-col items-center justify-center h-full px-8 md:px-16 lg:px-24 py-8 text-center">
+      {label && (
+        <p
+          className="font-mono uppercase tracking-[0.3em] mb-4 md:mb-6 text-base md:text-xl"
+          style={{ color: pal.accent }}
+        >
+          {label}
+        </p>
+      )}
+
+      <h3
+        className="font-serif font-black italic text-theme-text max-w-3xl leading-tight mb-6 md:mb-10"
+        style={{ fontSize: 'clamp(2rem, 4.5vw, 4rem)' }}
+      >
+        {title}
+      </h3>
+
+      <div className="max-w-2xl w-full space-y-4 md:space-y-5 overflow-y-auto" style={{ maxHeight: '45vh' }}>
+        {items.map((item, i) => (
+          <div key={i} className="flex items-start gap-3 md:gap-4 text-left">
+            {item.bullet && (
+              <span
+                className="shrink-0 rounded-full mt-2"
+                style={{ width: 8, height: 8, backgroundColor: pal.accent, marginTop: '0.6rem' }}
+              />
+            )}
+            <p
+              className={`leading-relaxed text-theme-text/80 ${item.bullet ? 'font-normal' : 'font-light'}`}
+              style={{ fontSize: 'clamp(1.05rem, 2vw, 1.4rem)' }}
             >
-              <span className="uppercase tracking-[0.2em] font-bold opacity-80 group-hover:opacity-100 group-hover:text-theme-accent transition-colors">
-                Şarkıları İncelemeye Başla
-              </span>
-              <div className="w-10 h-10 rounded-full bg-theme-surface flex items-center justify-center group-hover:bg-theme-accent transition-colors">
-                <span className="block transform group-hover:translate-x-1 transition-transform text-theme-text group-hover:text-white">→</span>
-              </div>
-            </button>
-          </motion.div>
+              {item.text}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+// ── Main export ─────────────────────────────────────────────────────────────
+export function ReportSlide({
+  sectionType,
+  sectionLabel,
+  sectionTitle,
+  bodyLines,
+  sectionIndex,
+  totalSections,
+  reportTitle,
+  isLastSection,
+  onNavigateToTimeline,
+  onBackToHome,
+}: ReportSlideProps) {
+  const pal = PALETTES[sectionIndex % PALETTES.length];
+
+  return (
+    <div className="absolute inset-0 overflow-hidden bg-theme-bg">
+      {/* Glowing orb */}
+      <div
+        className="absolute pointer-events-none rounded-full blur-3xl"
+        style={{
+          background: pal.orb,
+          opacity: 0.15,
+          width: '65vw',
+          height: '65vw',
+          top: '-20vw',
+          right: '-15vw',
+          willChange: 'auto',
+        }}
+      />
+
+      {/* Content */}
+      <div className="relative z-10 h-full">
+        {sectionType === 'cover' ? (
+          <CoverLayout lines={bodyLines} pal={pal} />
+        ) : sectionType === 'chapter' ? (
+          <ChapterLayout label={sectionLabel} title={sectionTitle} bodyLines={bodyLines} pal={pal} sectionIndex={sectionIndex} />
+        ) : (
+          <SectionLayout label={sectionLabel} title={sectionTitle} bodyLines={bodyLines} pal={pal} />
         )}
-      </motion.article>
+      </div>
+
+      {/* CTA on last section */}
+      {isLastSection && (
+        <div className="absolute bottom-28 md:bottom-32 left-1/2 -translate-x-1/2 z-20">
+          <button
+            onClick={onNavigateToTimeline}
+            className="flex items-center gap-3 px-6 md:px-8 py-3 md:py-4 rounded-full font-bold text-base md:text-lg uppercase tracking-widest transition-colors duration-200 pointer-events-auto"
+            style={{ background: pal.accent, color: '#050510' }}
+          >
+            <ListMusic className="w-5 h-5" />
+            Şarkıları İncelemeye Başla
+          </button>
+        </div>
+      )}
     </div>
   );
 }

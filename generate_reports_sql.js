@@ -5,13 +5,17 @@ const mdPath = '/home/isenbuqa/.gemini/antigravity/brain/935d72c4-8993-4609-bc37
 const outputPath = path.join(__dirname, 'insert_reports.sql');
 
 try {
-  const content = fs.readFileSync(mdPath, 'utf8');
+  const rawContent = fs.readFileSync(mdPath, 'utf8');
+  // Strip '---' horizontal rules since we now parse by headings in the frontend
+  const content = rawContent.replace(/\n---\n/g, '\n');
   const escapedContent = content.replace(/'/g, "''");
   
   const sql = `-- Otomatik Oluşturulan Rapor Ekleme Scripti
 
+TRUNCATE TABLE public.decade_reports;
+
 INSERT INTO public.decade_reports (decade_start, title, content_md) VALUES
-(1990, '1990’lar Japonya’sının Müzik Üzerinden Sosyo-Kültürel ve Ekonomik Analizi', '${escapedContent}');
+(1990, '1990-1999 J-Pop Şarkıları Üzerinden Toplumsal Bir Çözümleme', '${escapedContent}');
 `;
 
   fs.writeFileSync(outputPath, sql);
