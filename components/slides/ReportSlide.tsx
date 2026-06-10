@@ -182,17 +182,16 @@ export function ReportSlide({
 
   return (
     <div className="absolute inset-0 overflow-hidden bg-theme-bg">
-      {/* Glowing orb */}
+      {/* Glowing orb — no blur, just opacity radial gradient for performance */}
       <div
-        className="absolute pointer-events-none rounded-full blur-3xl"
+        className="absolute pointer-events-none rounded-full"
         style={{
-          background: pal.orb,
-          opacity: 0.15,
-          width: '65vw',
-          height: '65vw',
+          background: `radial-gradient(circle, ${pal.orb} 0%, transparent 70%)`,
+          opacity: 0.2,
+          width: '70vw',
+          height: '70vw',
           top: '-20vw',
           right: '-15vw',
-          willChange: 'auto',
         }}
       />
 

@@ -11,13 +11,13 @@ interface SlideWrapperProps {
 }
 
 const TRANSITION = {
-  duration: 0.45,
+  duration: 0.4,
   ease: [0.25, 0.46, 0.45, 0.94] as [number, number, number, number],
 };
 
 const variants = {
   enter: (direction: number) => ({
-    y: direction > 0 ? '3%' : '-3%',
+    y: direction > 0 ? '2%' : '-2%',
     opacity: 0,
   }),
   center: {
@@ -26,9 +26,9 @@ const variants = {
     transition: TRANSITION,
   },
   exit: (direction: number) => ({
-    y: direction < 0 ? '3%' : '-3%',
+    y: direction < 0 ? '2%' : '-2%',
     opacity: 0,
-    transition: { ...TRANSITION, duration: 0.3 },
+    transition: { ...TRANSITION, duration: 0.25 },
   }),
 };
 
@@ -40,14 +40,12 @@ export function SlideWrapper({ children, direction = 1, className = '', themeCol
       initial="enter"
       animate="center"
       exit="exit"
-      style={{ willChange: 'transform, opacity' }}
-      className={`absolute inset-0 w-full h-full flex flex-col items-center justify-center overflow-hidden bg-theme-bg transition-colors duration-500 ${className}`}
+      style={{ willChange: 'opacity, transform' }}
+      className={`absolute inset-0 w-full h-full flex flex-col items-center justify-center overflow-hidden bg-theme-bg ${className}`}
     >
-      <div className="absolute top-[-100px] right-[-100px] w-[500px] h-[500px] bg-theme-accent/10 rounded-full blur-[120px] pointer-events-none z-0" />
-      <div className="absolute bottom-[-100px] left-[-100px] w-[600px] h-[600px] bg-theme-accent-sec/5 rounded-full blur-[150px] pointer-events-none z-0" />
-
+      {/* Lightweight color hint — no blur, no mix-blend */}
       {themeColor && (
-        <div className={`absolute inset-0 opacity-10 blur-[50px] bg-gradient-to-br ${themeColor} mix-blend-screen light:mix-blend-multiply light:opacity-20 pointer-events-none z-0`} />
+        <div className={`absolute inset-0 opacity-[0.06] bg-gradient-to-br ${themeColor} pointer-events-none z-0`} />
       )}
 
       {children}

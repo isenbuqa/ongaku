@@ -281,12 +281,12 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
 
   return (
     <div 
-      className="fixed inset-0 bg-theme-bg overflow-hidden select-none transition-colors duration-500 font-sans"
+      className="fixed inset-0 bg-theme-bg overflow-hidden select-none font-sans"
       onClick={handleZoneClick}
     >
       {/* Theme Toggle */}
       <button 
-        className={`absolute top-6 right-6 md:top-8 md:right-8 z-50 p-3 md:p-5 rounded-full border border-theme-border text-theme-text hover:bg-theme-surface hover:border-theme-border-hover transition-all duration-300 pointer-events-auto bg-theme-bg/50 backdrop-blur-sm md:bg-transparent ${isModalOpen ? 'opacity-0 pointer-events-none translate-y-[-10px]' : 'opacity-100'}`}
+        className={`absolute top-6 right-6 md:top-8 md:right-8 z-50 p-3 md:p-5 rounded-full border border-theme-border text-theme-text hover:bg-theme-surface hover:border-theme-border-hover transition-opacity duration-200 pointer-events-auto bg-theme-bg ${isModalOpen ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}
         onClick={(e) => {
           e.stopPropagation();
           setIsLight(prev => !prev);
@@ -328,7 +328,7 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
               disabled={currentIndex === 0}
             >
               <div className="text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-theme-faint mb-3 group-hover:text-theme-text transition-colors hidden md:block">ÖNCEKİ</div>
-              <div className="w-10 h-10 md:w-16 md:h-16 border border-theme-border rounded-full flex items-center justify-center group-hover:border-theme-border-hover transition-colors bg-theme-bg/50 backdrop-blur-sm md:bg-transparent">
+              <div className="w-10 h-10 md:w-16 md:h-16 border border-theme-border rounded-full flex items-center justify-center group-hover:border-theme-border-hover transition-colors bg-theme-bg">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="md:w-6 md:h-6"><path d="M15 19l-7-7 7-7"/></svg>
               </div>
             </button>
@@ -339,7 +339,7 @@ export function PresentationDeck({ isLiveEditMode = false }: { isLiveEditMode?: 
               disabled={currentIndex === slides.length - 1}
             >
               <div className="text-xs md:text-sm font-bold tracking-[0.2em] uppercase text-theme-accent mb-3 group-hover:text-theme-text transition-colors hidden md:block">SONRAKİ</div>
-              <div className="w-10 h-10 md:w-16 md:h-16 border border-theme-accent rounded-full flex items-center justify-center bg-theme-accent/20 md:bg-theme-accent/10 group-hover:bg-theme-accent/30 transition-colors backdrop-blur-sm">
+              <div className="w-10 h-10 md:w-16 md:h-16 border border-theme-accent rounded-full flex items-center justify-center bg-theme-accent/20 group-hover:bg-theme-accent/30 transition-colors">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className="md:w-6 md:h-6"><path d="M9 5l7 7-7 7"/></svg>
               </div>
             </button>
